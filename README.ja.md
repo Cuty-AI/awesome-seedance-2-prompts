@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" />
+<a href="https://www.cuty.ai/prompts/seedance-2"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" /></a>
 
 # 🎬 Awesome Seedance 2.0 Prompts
 
@@ -61,9 +61,9 @@
 
 **説明:** 巨大な黒い壁が静かに砂漠を進み、夕日を背景にしたメガシティに向かってパニックを引き起こし、電子機器が故障する中、神秘的に停止し霧に溶け込む。
 
-<a href="https://x.com/AllaAisling/status/2058319311635353837"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="動く壁：砂漠のメガシティの黙示録" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="動く壁：砂漠のメガシティの黙示録" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3580dc9f3b56.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -94,9 +94,9 @@
 
 **説明:** バリスタがボトムレスエスプレッソを抽出し、シルキーなマイクロフォームを泡立て、日差しの差し込むカフェで複雑な駆ける馬のラテアートを注ぎ、シネマティックなラックフォーカスの公開で終わります。
 
-<a href="https://x.com/EricoolWong/status/2058318221414109445"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="シネマティックバリスタ: 駆ける馬のラテアート" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="シネマティックバリスタ: 駆ける馬のラテアート" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/479578e2ec87.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -172,9 +172,9 @@ ASMRコーヒー音
 
 **説明:** 孤独なダンサーが黒い虚空の中で反射する水銀の海の上でシュールな振り付けを行い、波紋、浮遊する滴、鏡のようなドッペルゲンガー、崩壊する重力が現実を曲げます。
 
-<a href="https://x.com/LudovicCreator/status/2058265477982384185"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="虚空の中の液体水銀のダンス" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="虚空の中の液体水銀のダンス" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/c6bce1ee1685.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -204,9 +204,9 @@ ASMRコーヒー音
 
 **説明:** アニメスタイルのライダーが曇りのハイウェイでウィリー、S字パターンのウィーブ、ストッピー、ドラマティックなサイドスライドポーズを行い、低い角度、ドローンの上空から、ジンバルトラッキングで捉えられる。
 
-<a href="https://x.com/jpsky23/status/2058258554931618161"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="アニメハイウェイバイクスタント" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="アニメハイウェイバイクスタント" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cda7f2970c41.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -236,9 +236,9 @@ ASMRコーヒー音
 
 **説明:** 21歳の日本人インフルエンサーが、光る野球スタジアムでの湿気のある夏の夜を記録し、iPhoneの自撮りVlogとスポーツ放送の望遠ショット、ファンカムの瞬間を融合させます。
 
-<a href="https://x.com/meng_dagg695/status/2058191084157874248"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="東京野球スタジアムインフルエンサーVlog" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="東京野球スタジアムインフルエンサーVlog" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/e700a43b111e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -254,9 +254,9 @@ ASMRコーヒー音
 
 **説明:** 光る傷を持つ怪物のような変異サメがハリケーンに沈んだメガシティの洪水に浸かった通りから突き出し、装甲車両を飲み込み、高層ビルを破壊しながら上空で雷が激しくなる。
 
-<a href="https://x.com/CharaspowerAI/status/2058186210854490416"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="変異サメが洪水に浸かったメガシティを飲み込む" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="変異サメが洪水に浸かったメガシティを飲み込む" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1de6cf65e9b0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -275,9 +275,9 @@ ASMRコーヒー音
 
 **説明:** 疲れた若い女性がビリーのパワープロテインバーを一口食べることで変身し、鋭い集中力、ジムの強さ、自信に満ちたエネルギーを得る様子を、輝く変化効果を伴うシネマティックモンタージュで描いています。
 
-<a href="https://x.com/jji1jj/status/2058155607572553891"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="ビリーのパワープロテインバーコマーシャル" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="ビリーのパワープロテインバーコマーシャル" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/342a079112a4.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -349,9 +349,9 @@ ASMRコーヒー音
 
 **説明:** アニメの花嫁が、日差しの差し込む待合室で結婚式の朝の準備を進め、ドレスのフィッティング、コルセットの紐を締め、ベールを付け、アクセサリーを身に着けて、式に向かう様子を描きます。
 
-<a href="https://x.com/YaReYaRu30Life/status/2058117100993175847"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="アニメ花嫁: 結婚式の準備" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="アニメ花嫁: 結婚式の準備" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/de9eac3f21c0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -438,9 +438,9 @@ ASMRコーヒー音
 
 **説明:** シームレスな白いスタジオ背景でのシャワルマヒーロー構成のプレミアム浮遊フードフォトグラフィー。浮かんでいる食材、柔らかな影、クリスプなマクロライティングが8Kエディトリアルスタイルで表現されています。
 
-<a href="https://x.com/HumanBeing34061/status/2058081051692699917"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="浮遊するシャワルマ プレミアムフードコマーシャル" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="浮遊するシャワルマ プレミアムフードコマーシャル" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/40828f2339e2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -465,9 +465,9 @@ ASMRコーヒー音
 
 **説明:** 韓国の女の子が居心地の良い日差しの差し込むキッチンで自家製の塩パンを焼き、生地をこね、バターを巻き込み、輝くオーブンから蒸気を上げる黄金のパンを取り出し、幸せそうに一口食べる様子。
 
-<a href="https://x.com/SimplyAnnisa/status/2058068924806160785"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="居心地の良い韓国の塩パン焼きVlog" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="居心地の良い韓国の塩パン焼きVlog" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/82e0f69d1668.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -494,9 +494,9 @@ ASMRコーヒー音
 
 **説明:** マスクをつけたガンナーが白黒のエネルギーボルトを発射し、廃墟となったサイバーパンクモールでアジャイルなオレンジブレードの剣士と対決し、壁走り、テレポートダッシュ、バレットタイムの衝突を交わす。
 
-<a href="https://x.com/colossalmeiraz/status/2057984427662233646"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="サイバーパンクモール：ガンナー対ブレーダーの決闘" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="サイバーパンクモール：ガンナー対ブレーダーの決闘" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/209c8edd0990.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -533,9 +533,9 @@ ASMRコーヒー音
 
 **説明:** ゼウス、ポセイドン、ハデスが、天体アールデコラウンジでスタイライズされたファンタジージャズトリオとして演奏し、雷のサックス、海のエネルギーのギター、絵画的な神話的ビジュアルを通して歌います。
 
-<a href="https://x.com/craftian_keskin/status/2057803161742545351"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="オリンピアの神々のジャズトリオパフォーマンス" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="オリンピアの神々のジャズトリオパフォーマンス" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/2d3d322f6d9e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -587,9 +587,9 @@ ASMRコーヒー音
 
 **説明:** アニメキャラクターが日差しの差し込む針葉樹林の中で、切り株の上で一人でNIPPONカップラーメンを静かに準備する様子を、点火からすするまでの詳細なマクロショットで捉えています。
 
-<a href="https://x.com/studio_oneroom/status/2057763237790453863"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="森のカップラーメン：アニメ料理儀式" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="森のカップラーメン：アニメ料理儀式" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/5e3d87896e59.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -635,9 +635,9 @@ cut17: 斜め側面からのバストショット。ため息をつき、遠く�
 
 **説明:** ユーモラスな光る森の生き物が大きな魔法のベリーを見つけ、キノコにぶつかった後、苔とホタルの中を追いかけ、そしてそれを捕まえて小さな勝利のダンスを踊ります。
 
-<a href="https://x.com/umesh_ai/status/2057711837052064215"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="森の生き物の光るベリーの冒険" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="森の生き物の光るベリーの冒険" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/4f6dde901436.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -653,9 +653,9 @@ cut17: 斜め側面からのバストショット。ため息をつき、遠く�
 
 **説明:** スチームパンクの剣士が巨大な飛行船に乗り込み、爆発の中でエイリアンを切り裂き、スローモーションで敵を蹴り飛ばし、蒸気パラシュートの下で降下する生の手持ちiPhoneスタイルの追跡。
 
-<a href="https://x.com/john87445528/status/2057596282173305004"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="手持ちスチームパンク飛行船空中戦" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="手持ちスチームパンク飛行船空中戦" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d6aac7439543.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -671,9 +671,9 @@ cut17: 斜め側面からのバストショット。ため息をつき、遠く�
 
 **説明:** 若者が自宅に帰ると、筋肉質のジャッカルの神アヌビスがベッドでくつろいでいるのを見つける；神の耳の後ろを掻くと、彼は制御できない笑いに陥り、冷静さを失います。
 
-<a href="https://x.com/migrok293703/status/2057586735597375803"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="アヌビスの訪問：くすぐりやすい神" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="アヌビスの訪問：くすぐりやすい神" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8abc06c20b93.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -689,9 +689,9 @@ cut17: 斜め側面からのバストショット。ため息をつき、遠く�
 
 **説明:** 日差しの差し込む森の中で、鎧を着た騎士たちが巨大なオオカミと戦うクローズアップのシネマティックな中世の戦闘、獣が踏みつけ、噛みつき、兵士を空中に投げ飛ばし、倒れる木々と塵の中で。
 
-<a href="https://x.com/Artsvisiongb/status/2057580247885721690"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="中世の騎士たち vs 巨大なオオカミ" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="中世の騎士たち vs 巨大なオオカミ" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3eaa764f0dd9.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -707,9 +707,9 @@ cut17: 斜め側面からのバストショット。ため息をつき、遠く�
 
 **説明:** ハイテク研究用潜水艦が生物発光の深海峡谷を逃げる中、巨大な先史時代の捕食者に追われる、垂直に上昇する脱出で終わる一連の連続した映画的ショット。
 
-<a href="https://x.com/IqraSaifiii/status/2057556032457678880"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="潜水艦の追跡：深淵の捕食者からの脱出" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="潜水艦の追跡：深淵の捕食者からの脱出" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/a46357b24e35.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -725,9 +725,9 @@ cut17: 斜め側面からのバストショット。ため息をつき、遠く�
 
 **説明:** 使者が崩壊する沿岸のメガシティを駆け抜け、嵐のタイタン、溶岩のコロッサス、海のレヴィアタンがスカイラインを引き裂き、単一のクライマティックなマルチエレメントの衝撃波に衝突する。
 
-<a href="https://x.com/LudovicCreator/status/2057536938278572529"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="使者の疾走：三つのタイタンの衝突" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="使者の疾走：三つのタイタンの衝突" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3d2d5eb50777.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -745,9 +745,9 @@ cut17: 斜め側面からのバストショット。ため息をつき、遠く�
 
 **説明:** 未来的な深海ダイバーがクラゲ、イソギンチャク、銀色の魚と共に光る生物発光の深淵を滑るように進み、最終的にボリューメトリックな光に包まれた古代の成長した沈没船を発見する。
 
-<a href="https://x.com/john_my07/status/2057486242649133097"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="生物発光の深淵：深海沈没船ダイブ" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="生物発光の深淵：深海沈没船ダイブ" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8d78faf435f3.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -765,9 +765,9 @@ cut17: 斜め側面からのバストショット。ため息をつき、遠く�
 
 **説明:** 焦点を合わせたスナイパーが廃墟の塔に隠れ、スコープ越しにコンボイを追跡し、1発の正確なショットを放ち、連鎖爆発を引き起こし、その後静かに武器を下ろす。
 
-<a href="https://x.com/CharaspowerAI/status/2057468988620231046"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="孤独なスナイパー: 廃墟のコンボイ攻撃" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="孤独なスナイパー: 廃墟のコンボイ攻撃" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d4f78af28f8f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -786,9 +786,9 @@ cut17: 斜め側面からのバストショット。ため息をつき、遠く�
 
 **説明:** 日の出の納屋で小さくて怯えた子馬を育てる若い女性を追った感情的なシネマティック予告編。季節を通じて共にトレーニングし、チャンピオン競走馬のパートナーに成長していく様子。
 
-<a href="https://x.com/heyfatema/status/2057401743114383831"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="子馬からチャンピオンへ：馬のトレーニング予告編" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="子馬からチャンピオンへ：馬のトレーニング予告編" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/665da84f45e8.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -804,9 +804,9 @@ cut17: 斜め側面からのバストショット。ため息をつき、遠く�
 
 **説明:** NOIR ATLAS メンズ香水のためのダークでプレミアムな15秒のシネマティックコマーシャル。金のディテールが施された黒いガラスのボトル、渦巻く煙、スローモーションの露出、ムーディーな夜の街の明かりを特徴としています。
 
-<a href="https://x.com/maarcoofdezz/status/2057371189207584943"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS: ラグジュアリーコロンコマーシャル" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS: ラグジュアリーコロンコマーシャル" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1dd876bc6770.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -822,9 +822,9 @@ NOIR ATLAS メンズ香水のための15秒のフォトリアリスティック�
 
 **説明:** 古いマスクをかぶったアニメのキャスティング局の受付が出口ゲートに向かって歩き、真鍮のリーダーにマスクをスタンプし、木製のドアを通って夕方の夕日へと進む。
 
-<a href="https://x.com/Toshi_nyaruo_AI/status/2057371056063553628"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="キャスティング局の出口：マスクをかぶったアニメの事務員" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="キャスティング局の出口：マスクをかぶったアニメの事務員" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/f1d87e5b1060.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -907,9 +907,9 @@ Mioriの正確なキャラクターロック
 
 **説明:** 詩の朗読が終了し、黒いシャツを着た朗読者と赤いフーディを着た参加者が握手を交わします。頻繁なクイックカットとダイナミックなカメラアングルを通じて劇的に捉えられ、高角度の広がりのある風景ビューも含まれています。
 
-<a href="https://x.com/koheii/status/2057366338075779578"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="詩の朗読: 終了の握手" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="詩の朗読: 終了の握手" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/6b1a96d0a8e6.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -925,9 +925,9 @@ Mioriの正確なキャラクターロック
 
 **説明:** 懐中電灯のPOVが夜に小さなボートに向かって突進する巨大なカバを捉え、叫び声、落ちた光、回転する光の混乱、そして一つの重い水しぶきで終わる突然の暗闇を描写します。
 
-<a href="https://x.com/rahulnanda86/status/2057209986548421005"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="カバの襲撃：懐中電灯POVボートの混乱" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="カバの襲撃：懐中電灯POVボートの混乱" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/57222ca01b8c.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -1032,9 +1032,9 @@ POVの懐中電灯が小さなボートのすぐ横にある巨大なカバの�
 
 **説明:** 白髪で赤く光る目を持つ吸血鬼ドラエヴが影から突進し、一人のギャングを壁に叩きつけ、もう一人をコンクリートに蹴り飛ばす brutal close-quarters martial arts。
 
-<a href="https://x.com/Cortex__Visual/status/2057169968660103528"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="吸血鬼ドラエヴ：シャドーブリッツ戦闘" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="吸血鬼ドラエヴ：シャドーブリッツ戦闘" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cf9612e598f2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -1050,9 +1050,9 @@ POVの懐中電灯が小さなボートのすぐ横にある巨大なカバの�
 
 **説明:** 打撲した潜入捜査官がネオンに照らされた高級ホテルの廊下で流れるようなガンフーの振り付けで戦い、ガラスの壁を粉々にし、至近距離での銃撃を交わした後、燃える残骸の中に一人立っている。
 
-<a href="https://x.com/CharaspowerAI/status/2057106600817557875"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="潜入捜査官：高級ホテルのガンフー" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="潜入捜査官：高級ホテルのガンフー" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/75d543f2cc4b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -1071,9 +1071,9 @@ POVの懐中電灯が小さなボートのすぐ横にある巨大なカバの�
 
 **説明:** 復讐に駆られたヒロインが、家族を虐殺した恐ろしいモグイ一族を狩るために炎と闇の中を旅し、死の戦士たちと自らの恐怖に立ち向かう。
 
-<a href="https://x.com/Elevatestudio3/status/2057090370803273904"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="モグイ一族：英雄の復讐トレーラー" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="モグイ一族：英雄の復讐トレーラー" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/02223aa2b8a7.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -1089,9 +1089,9 @@ POVの懐中電灯が小さなボートのすぐ横にある巨大なカバの�
 
 **説明:** チームDogsとCatsの間で行われるハイエネルギーなバスケットボールの試合。主人公がパスを受け取り、ダイナミックなマルチアングルショットでディフェンダーをかわし、力強いスラムダンクでフィニッシュする。
 
-<a href="https://x.com/ai_animer/status/2057089104521924777"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="スラムダンク：Dogs対Catsバスケットボール" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="スラムダンク：Dogs対Catsバスケットボール" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/772857f9a93e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -1107,9 +1107,9 @@ POVの懐中電灯が小さなボートのすぐ横にある巨大なカバの�
 
 **説明:** 剣を持つ女性が凍った氷の上で巨大なホッキョクグマと戦い、その後、彼女がリビングルームでヘッドセットを外すことでそれがVRであったことがシームレスなマッチカットで明らかになる。
 
-<a href="https://x.com/itsphotogptai/status/2057039315331690930"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="ホッキョクグマVR: マッチカットの明らかにする瞬間" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="ホッキョクグマVR: マッチカットの明らかにする瞬間" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/758e195d461f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -1133,9 +1133,9 @@ POVの懐中電灯が小さなボートのすぐ横にある巨大なカバの�
 
 **説明:** 流れる花柄のドレスを着た茶色の髪の女性が、缶を開けるところからゴールデンアワーのサンセットでの乾杯まで、トロピカルビーチのシーンで冷えたサマークラブポグモサの缶を楽しんでいます。
 
-<a href="https://x.com/aaliya_va/status/2057012397710213407"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="サマークラブポグモサトロピカルビーチ広告" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="サマークラブポグモサトロピカルビーチ広告" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/86efc72ec141.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 
@@ -1190,9 +1190,9 @@ POVの懐中電灯が小さなボートのすぐ横にある巨大なカバの�
 
 **説明:** 人間の戦士がハイテク施設内で強力なヒューマノイドAIロボットと戦い、衝撃波のパンチを交わし、火花を散らす金属の衝撃、ブロックバスターのSFスタイルでのスローモーションフィニッシングムーブを繰り広げる。
 
-<a href="https://x.com/Itswsm105f/status/2056967677994795446"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="人間対AIロボット：SFバトル" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="人間対AIロボット：SFバトル" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1184c145832b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://img.shields.io/badge/%E2%96%B6%20%E5%8B%95%E7%94%BB%E3%82%92%E8%A6%8B%E3%82%8B-FF0000?style=for-the-badge&logoColor=white" alt="動画を見る" /></a>
 
 **プロンプト:**
 

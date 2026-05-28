@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" />
+<a href="https://www.cuty.ai/prompts/seedance-2"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" /></a>
 
 # 🎬 Awesome Seedance 2.0 Prompts
 
@@ -61,9 +61,9 @@
 
 **설명:** 거대한 검은 벽이 사막을 가로질러 일몰 메가시티로 조용히 다가가며 공황을 일으키고, 신비롭게 멈추고 안개로 녹아 사라지면서 전자기기가 고장난다.
 
-<a href="https://x.com/AllaAisling/status/2058319311635353837"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="움직이는 벽: 사막 메가시티의 종말" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="움직이는 벽: 사막 메가시티의 종말" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3580dc9f3b56.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -94,9 +94,9 @@
 
 **설명:** 바리스타가 바닥 없는 에스프레소를 추출하고, 부드러운 마이크로폼을 스팀하며, 햇빛이 비치는 카페에서 복잡한 달리는 말 라떼 아트를 붓고, 영화 같은 랙 포커스 공개로 마무리합니다.
 
-<a href="https://x.com/EricoolWong/status/2058318221414109445"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="영화 같은 바리스타: 달리는 말 라떼 아트" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="영화 같은 바리스타: 달리는 말 라떼 아트" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/479578e2ec87.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -172,9 +172,9 @@ ASMR 커피 소리
 
 **설명:** 외로운 무용수가 검은 공허 속에서 반사성 수은 바다 위에서 초현실적인 안무를 수행하며 물결, 떠 있는 방울, 거울 같은 도플갱어, 붕괴하는 중력이 현실을 구부린다.
 
-<a href="https://x.com/LudovicCreator/status/2058265477982384185"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="공허 속의 액체 수은 춤" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="공허 속의 액체 수은 춤" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/c6bce1ee1685.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -204,9 +204,9 @@ ASMR 커피 소리
 
 **설명:** 애니메이션 스타일의 라이더가 흐린 고속도로에서 휠리, S자 패턴, 스톱피, 극적인 측면 슬라이드 포즈를 수행하며, 낮은 각도, 드론 오버헤드, 짐벌 추적을 통해 포착된다.
 
-<a href="https://x.com/jpsky23/status/2058258554931618161"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="애니메이션 고속도로 오토바이 스턴트" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="애니메이션 고속도로 오토바이 스턴트" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cda7f2970c41.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -236,9 +236,9 @@ ASMR 커피 소리
 
 **설명:** 21세의 일본 인플루언서가 빛나는 야구 스타디움에서 습한 여름 밤을 기록하며 아이폰 셀카 브이로그와 스포츠 방송의 망원 촬영, 팬 캠 순간을 혼합합니다.
 
-<a href="https://x.com/meng_dagg695/status/2058191084157874248"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="도쿄 야구 스타디움 인플루언서 브이로그" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="도쿄 야구 스타디움 인플루언서 브이로그" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/e700a43b111e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -254,9 +254,9 @@ ASMR 커피 소리
 
 **설명:** 빛나는 흉터를 지닌 괴물 같은 변종 상어가 허리케인에 잠긴 대도시의 물에 잠긴 거리에서 솟구쳐 올라 장갑차를 삼키고 마천루를 무너뜨리며 위에서 번개가 내리치는 모습입니다.
 
-<a href="https://x.com/CharaspowerAI/status/2058186210854490416"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="변종 상어가 물에 잠긴 대도시를 집어삼키다" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="변종 상어가 물에 잠긴 대도시를 집어삼키다" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1de6cf65e9b0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -275,9 +275,9 @@ ASMR 커피 소리
 
 **설명:** 피곤한 젊은 여성이 Billy's Power Protein Bar를 한 입 베어 물고, 날카로운 집중력, 체육관의 힘, 자신감 있는 에너지를 얻으며 빛나는 변환 효과가 있는 시네마틱 몽타주를 통해 변신합니다.
 
-<a href="https://x.com/jji1jj/status/2058155607572553891"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="Billy's Power Protein Bar 광고" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="Billy's Power Protein Bar 광고" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/342a079112a4.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -349,9 +349,9 @@ Billy’s Power Protein Bar를 여는 손 클로즈업.
 
 **설명:** 애니메이션 신부가 햇살이 비치는 대기실에서 결혼식 아침을 준비하며 드레스 피팅, 코르셋 끈 조정, 베일 착용, 액세서리 착용을 거쳐 의식으로 나아갑니다.
 
-<a href="https://x.com/YaReYaRu30Life/status/2058117100993175847"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="애니메이션 신부: 결혼식 준비" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="애니메이션 신부: 결혼식 준비" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/de9eac3f21c0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -438,9 +438,9 @@ Billy’s Power Protein Bar를 여는 손 클로즈업.
 
 **설명:** 매끄러운 흰색 스튜디오 배경 위에서 부유하는 음식 사진으로, 공중에 떠 있는 재료, 부드러운 그림자 및 선명한 매크로 조명이 8K 편집 스타일로 표현된 샤와르마 히어로 구성.
 
-<a href="https://x.com/HumanBeing34061/status/2058081051692699917"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="부유하는 샤와르마 프리미엄 음식 광고" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="부유하는 샤와르마 프리미엄 음식 광고" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/40828f2339e2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -465,9 +465,9 @@ Billy’s Power Protein Bar를 여는 손 클로즈업.
 
 **설명:** 한국 소녀가 햇살이 비치는 아늑한 주방에서 홈메이드 소금빵을 굽고, 반죽을 반죽하고, 버터를 넣고, 빛나는 오븐에서 김이 나는 황금색 덩어리를 꺼내 행복하게 한 입 베어 먹는 모습.
 
-<a href="https://x.com/SimplyAnnisa/status/2058068924806160785"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="아늑한 한국 소금빵 굽기 브이로그" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="아늑한 한국 소금빵 굽기 브이로그" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/82e0f69d1668.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -494,9 +494,9 @@ Billy’s Power Protein Bar를 여는 손 클로즈업.
 
 **설명:** 마스크를 쓴 총잡이가 흑백 에너지 볼트를 발사하며 버려진 사이버펑크 쇼핑몰에서 민첩한 오렌지 블레이드 검객과 대결하며 벽 달리기, 텔레포트 대시, 총알 시간 충돌을 교환합니다.
 
-<a href="https://x.com/colossalmeiraz/status/2057984427662233646"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="사이버펑크 쇼핑몰: 총잡이 대 검객 결투" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="사이버펑크 쇼핑몰: 총잡이 대 검객 결투" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/209c8edd0990.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -533,9 +533,9 @@ Billy’s Power Protein Bar를 여는 손 클로즈업.
 
 **설명:** 제우스, 포세이돈, 하데스가 천상의 아르 데코 라운지에서 스타일화된 판타지 재즈 트리오로 공연하며, 번개 색소폰, 바다 에너지 기타를 연주하고 화가의 신화적 비주얼을 통해 노래합니다.
 
-<a href="https://x.com/craftian_keskin/status/2057803161742545351"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="올림피안 신들 재즈 트리오 공연" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="올림피안 신들 재즈 트리오 공연" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/2d3d322f6d9e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -587,9 +587,9 @@ Billy’s Power Protein Bar를 여는 손 클로즈업.
 
 **설명:** 애니메이션 캐릭터가 햇빛이 비치는 침엽수 숲의 나무 그루터기 위에서 혼자 NIPPON 컵라면을 차분하게 준비하는 모습을 점화에서부터 후루룩까지의 모든 세부 사항을 매크로 샷으로 포착합니다.
 
-<a href="https://x.com/studio_oneroom/status/2057763237790453863"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="숲 속 컵라면: 애니메이션 요리 의식" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="숲 속 컵라면: 애니메이션 요리 의식" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/5e3d87896e59.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -635,9 +635,9 @@ cut17: 대각선 측면에서의 버스트 샷. 한숨을 쉬며 먼 나무를 �
 
 **설명:** 기발한 빛나는 숲 속 생물이 거대한 마법의 베리를 발견하고, 버섯에 부딪힌 후 이끼와 반딧불이를 지나 쫓아가다가 결국 베리를 잡고 작은 승리의 춤을 춥니다.
 
-<a href="https://x.com/umesh_ai/status/2057711837052064215"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="숲 속 생물의 빛나는 베리 모험" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="숲 속 생물의 빛나는 베리 모험" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/4f6dde901436.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -653,9 +653,9 @@ cut17: 대각선 측면에서의 버스트 샷. 한숨을 쉬며 먼 나무를 �
 
 **설명:** 스팀펑크 검객이 거대한 비행선에 탑승하고, 폭발 중 외계인을 베고, 느린 동작으로 적을 차내보내며, 증기 패러슈트 아래로 하강하는 원시 핸드헬드 아이폰 스타일의 추격.
 
-<a href="https://x.com/john87445528/status/2057596282173305004"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="핸드헬드 스팀펑크 비행선 공중 전투" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="핸드헬드 스팀펑크 비행선 공중 전투" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d6aac7439543.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -671,9 +671,9 @@ cut17: 대각선 측면에서의 버스트 샷. 한숨을 쉬며 먼 나무를 �
 
 **설명:** 젊은이가 집에 돌아와 근육질의 자칼 신 아누비스가 침대에 누워 있는 모습을 발견합니다; 신의 귀 뒤를 긁는 것이 그를 통제할 수 없는 킥킥거림으로 이끌어 그의 침착함을 깨뜨립니다.
 
-<a href="https://x.com/migrok293703/status/2057586735597375803"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="아누비스 방문: 간지럼을 타는 신" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="아누비스 방문: 간지럼을 타는 신" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8abc06c20b93.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -689,9 +689,9 @@ cut17: 대각선 측면에서의 버스트 샷. 한숨을 쉬며 먼 나무를 �
 
 **설명:** 햇빛이 비치는 숲 속에서 갑옷을 입은 기사들이 거대한 늑대와 전투를 벌이는 클로즈업 시네마틱, 짐승이 기사를 짓밟고, 물어내고, 공중으로 던지는 가운데 나무가 쓰러지고 먼지가 날린다.
 
-<a href="https://x.com/Artsvisiongb/status/2057580247885721690"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="중세 기사 대 거대한 늑대" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="중세 기사 대 거대한 늑대" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3eaa764f0dd9.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -707,9 +707,9 @@ cut17: 대각선 측면에서의 버스트 샷. 한숨을 쉬며 먼 나무를 �
 
 **설명:** 고급 기술의 연구 잠수정이 거대한 선사시대 포식자에게 쫓기며 생물 발광하는 심해 협곡을 통과하는 연속적인 영화 샷으로, 수직으로 탈출하며 끝납니다.
 
-<a href="https://x.com/IqraSaifiii/status/2057556032457678880"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="잠수정 추격: 심해 포식자 탈출" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="잠수정 추격: 심해 포식자 탈출" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/a46357b24e35.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -725,9 +725,9 @@ cut17: 대각선 측면에서의 버스트 샷. 한숨을 쉬며 먼 나무를 �
 
 **설명:** 메신저가 해안 대도시를 가로질러 달리며 폭풍 타이탄, 용암 거인, 바다의 레비아탄이 스카이라인을 찢어놓고, 하나의 클라이맥틱한 다중 요소 충격파로 충돌하는 장면.
 
-<a href="https://x.com/LudovicCreator/status/2057536938278572529"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="메신저의 질주: 세 거인의 충돌" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="메신저의 질주: 세 거인의 충돌" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3d2d5eb50777.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -745,9 +745,9 @@ cut17: 대각선 측면에서의 버스트 샷. 한숨을 쉬며 먼 나무를 �
 
 **설명:** 미래형 심해 잠수부가 해파리, 말미잘, 은빛 물고기와 함께 빛나는 생물 발광 심연을 가로지르며, 마침내 볼륨 조명에 둘러싸인 고대의 덩굴이 자란 난파선을 발견합니다.
 
-<a href="https://x.com/john_my07/status/2057486242649133097"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="생물 발광 심연: 심해 난파선 다이빙" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="생물 발광 심연: 심해 난파선 다이빙" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8d78faf435f3.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -765,9 +765,9 @@ cut17: 대각선 측면에서의 버스트 샷. 한숨을 쉬며 먼 나무를 �
 
 **설명:** 집중한 저격수가 폐허가 된 황무지 탑에 숨겨져 조준경을 통해 호송대를 추적하고, 폭발 연쇄를 유발하는 정밀한 총알을 발사한 후 조용히 무기를 내립니다.
 
-<a href="https://x.com/CharaspowerAI/status/2057468988620231046"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="외로운 저격수: 황무지 호송대 공격" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="외로운 저격수: 황무지 호송대 공격" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d4f78af28f8f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -786,9 +786,9 @@ cut17: 대각선 측면에서의 버스트 샷. 한숨을 쉬며 먼 나무를 �
 
 **설명:** 해가 뜨는 헛간에서 작고 두려워하는 망아지를 키우는 젊은 여성의 감정적인 영화 예고편으로, 계절을 거치며 함께 훈련하여 챔피언 경주마 파트너로 성장하는 과정을 담고 있습니다.
 
-<a href="https://x.com/heyfatema/status/2057401743114383831"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="망아지에서 챔피언으로: 말 훈련 예고편" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="망아지에서 챔피언으로: 말 훈련 예고편" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/665da84f45e8.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -804,9 +804,9 @@ cut17: 대각선 측면에서의 버스트 샷. 한숨을 쉬며 먼 나무를 �
 
 **설명:** NOIR ATLAS 남성 향수를 위한 어두운 프리미엄 15초짜리 영화 광고로, 금색 디테일이 있는 검은 유리 병, 소용돌이치는 연기, 슬로우 모션 공개, 그리고 분위기 있는 야간 도시 불빛을 특징으로 합니다.
 
-<a href="https://x.com/maarcoofdezz/status/2057371189207584943"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS: 럭셔리 향수 광고" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS: 럭셔리 향수 광고" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1dd876bc6770.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -822,9 +822,9 @@ NOIR ATLAS 남성 향수를 위한 15초짜리 포토리얼리스틱 럭셔리 �
 
 **설명:** 고대 마스크를 쓴 애니메이션 캐스팅 국 접수원이 출구 게이트로 걸어가 마스크를 황동 리더에 도장한 후, 나무 문을 통해 저녁 석양으로 나아갑니다.
 
-<a href="https://x.com/Toshi_nyaruo_AI/status/2057371056063553628"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="캐스팅 국 출구: 가면을 쓴 애니메이션 사무원" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="캐스팅 국 출구: 가면을 쓴 애니메이션 사무원" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/f1d87e5b1060.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -907,9 +907,9 @@ sfx at [9.0s]: 무거운 문이 열리는 삐걱거림
 
 **설명:** 검은 셔츠를 입은 독자와 빨간 후드를 쓴 참가자가 악수를 나누며 시 낭독이 끝난다. 빈번한 빠른 컷과 역동적인 카메라 앵글, 높은 각도의 풍경 뷰를 통해 극적으로 포착되었다.
 
-<a href="https://x.com/koheii/status/2057366338075779578"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="시 낭독: 마무리 악수" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="시 낭독: 마무리 악수" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/6b1a96d0a8e6.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -925,9 +925,9 @@ sfx at [9.0s]: 무거운 문이 열리는 삐걱거림
 
 **설명:** 손전등 POV가 밤에 작은 보트로 돌진하는 거대한 하마를 포착하며, 비명, 떨어진 빛, 회전하는 빔의 혼란, 그리고 하나의 무거운 물 튀김으로 끝나는 갑작스러운 정전이 포함된다.
 
-<a href="https://x.com/rahulnanda86/status/2057209986548421005"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="하마 공격: 손전등 POV 보트 혼란" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="하마 공격: 손전등 POV 보트 혼란" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/57222ca01b8c.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -1032,9 +1032,9 @@ POV 손전등이 작은 보트 바로 옆에 있는 거대한 하마의 얼굴�
 
 **설명:** 하얀 머리와 빛나는 붉은 눈을 가진 드레이브가 그림자에서 돌진하여 한 갱스터를 벽에 내리치고, 또 다른 갱스터를 콘크리트로 차내며 잔인한 근접 무술을 펼친다.
 
-<a href="https://x.com/Cortex__Visual/status/2057169968660103528"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="뱀파이어 드레이브: 그림자 돌진 전투" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="뱀파이어 드레이브: 그림자 돌진 전투" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cf9612e598f2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -1050,9 +1050,9 @@ POV 손전등이 작은 보트 바로 옆에 있는 거대한 하마의 얼굴�
 
 **설명:** 멍든 비밀 요원이 네온 조명이 비치는 고급 호텔 복도를 유연한 총기 무술 안무로 싸우며 유리 벽을 부수고 근거리에서 총격을 주고받은 후, 타오르는 잔해 속에서 혼자 서 있다.
 
-<a href="https://x.com/CharaspowerAI/status/2057106600817557875"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="비밀 요원: 고급 호텔 총기 무술" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="비밀 요원: 고급 호텔 총기 무술" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/75d543f2cc4b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -1071,9 +1071,9 @@ POV 손전등이 작은 보트 바로 옆에 있는 거대한 하마의 얼굴�
 
 **설명:** 복수에 이끌리는 여주인공이 그녀의 가족을 학살한 무서운 Móguǐ 부족을 추적하기 위해 불과 어둠을 가로지르는 여정을 시작하며, 죽음의 전사들과 자신의 두려움에 맞서게 됩니다.
 
-<a href="https://x.com/Elevatestudio3/status/2057090370803273904"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="Móguǐ 부족: 영웅의 복수 예고편" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="Móguǐ 부족: 영웅의 복수 예고편" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/02223aa2b8a7.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -1089,9 +1089,9 @@ POV 손전등이 작은 보트 바로 옆에 있는 거대한 하마의 얼굴�
 
 **설명:** 팀 Dogs와 Cats 간의 고에너지 농구 경기로, 주인공이 패스를 받고, 역동적인 다각도 샷을 통해 수비수를 드리블하며, 강력한 슬램 덩크로 마무리합니다.
 
-<a href="https://x.com/ai_animer/status/2057089104521924777"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="슬램 덩크: Dogs 대 Cats 농구" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="슬램 덩크: Dogs 대 Cats 농구" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/772857f9a93e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -1107,9 +1107,9 @@ POV 손전등이 작은 보트 바로 옆에 있는 거대한 하마의 얼굴�
 
 **설명:** 검을 든 여성이 얼어붙은 얼음 위에서 거대한 북극곰과 싸우고, 매끄러운 매치 컷이 그녀가 거실에서 헤드셋을 벗는 VR임을 드러낸다.
 
-<a href="https://x.com/itsphotogptai/status/2057039315331690930"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="북극곰 VR: 매치 컷 공개" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="북극곰 VR: 매치 컷 공개" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/758e195d461f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -1133,9 +1133,9 @@ POV 손전등이 작은 보트 바로 옆에 있는 거대한 하마의 얼굴�
 
 **설명:** 흐르는 꽃무늬 드레스를 입은 갈색 머리 여성이 차가운 Summer Club Pogmosa 캔을 즐기며 해변 장면을 가로지르며, 캔을 열고 황금 시간대 석양에 건배하는 모습을 담고 있습니다.
 
-<a href="https://x.com/aaliya_va/status/2057012397710213407"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="Summer Club Pogmosa 열대 해변 광고" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="Summer Club Pogmosa 열대 해변 광고" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/86efc72ec141.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 
@@ -1190,9 +1190,9 @@ POV 손전등이 작은 보트 바로 옆에 있는 거대한 하마의 얼굴�
 
 **설명:** 고급 기술 시설 안에서 강력한 인간형 AI 로봇과 싸우는 인간 전사, 충격파 주먹을 주고받으며, 불꽃을 튕겨내는 금속 충격과 블록버스터 SF 스타일의 슬로우 모션 피니싱 무브.
 
-<a href="https://x.com/Itswsm105f/status/2056967677994795446"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="인간 대 AI 로봇: SF 격투" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="인간 대 AI 로봇: SF 격투" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1184c145832b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://img.shields.io/badge/%E2%96%B6%20%EB%B9%84%EB%94%94%EC%98%A4%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&logoColor=white" alt="비디오 보기" /></a>
 
 **프롬프트:**
 

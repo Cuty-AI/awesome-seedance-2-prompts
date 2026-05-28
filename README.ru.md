@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" />
+<a href="https://www.cuty.ai/prompts/seedance-2"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" /></a>
 
 # 🎬 Awesome Seedance 2.0 Prompts
 
@@ -61,9 +61,9 @@
 
 **Описание:** Колоссальная черная стена бесшумно движется по пустыне к мегаполису на закате, вызывая панику, прежде чем таинственно остановиться и раствориться в тумане, когда электроника выходит из строя.
 
-<a href="https://x.com/AllaAisling/status/2058319311635353837"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="Движущаяся стена: Апокалипсис в пустынном мегаполисе" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="Движущаяся стена: Апокалипсис в пустынном мегаполисе" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3580dc9f3b56.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -94,9 +94,9 @@
 
 **Описание:** Бариста готовит бездонный эспрессо, взбивает шелковистую микропену и наливает сложный латте-арт с скачущей лошадью в солнечном кафе, заканчивая кинематографическим раскрытием с фокусировкой.
 
-<a href="https://x.com/EricoolWong/status/2058318221414109445"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="Кинематографический бариста: Латте-арт с скачущей лошадью" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="Кинематографический бариста: Латте-арт с скачущей лошадью" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/479578e2ec87.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -172,9 +172,9 @@ ASMR звук кофе
 
 **Описание:** Одинокий танцор исполняет сюрреалистическую хореографию на отражающем океане ртути внутри черной пустоты, где волны, парящие капли, зеркальные двойники и коллапсирующая гравитация изгибают реальность.
 
-<a href="https://x.com/LudovicCreator/status/2058265477982384185"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="Танец жидкой ртути в пустоте" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="Танец жидкой ртути в пустоте" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/c6bce1ee1685.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -204,9 +204,9 @@ ASMR звук кофе
 
 **Описание:** Райдер в аниме-стиле выполняет вилли, маневрирует по S-образным траекториям, стоппи и драматические боковые скольжения по облачной автомагистрали, запечатленные с низких углов, дронов и трекинга на гимбале.
 
-<a href="https://x.com/jpsky23/status/2058258554931618161"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="Аниме Мотоциклетные Трюки на Автомагистрали" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="Аниме Мотоциклетные Трюки на Автомагистрали" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cda7f2970c41.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -236,9 +236,9 @@ ASMR звук кофе
 
 **Описание:** 21-летняя японская влиятельная персона документирует влажную летнюю ночь на светящемся бейсбольном стадионе, сочетая селфи-влоги с iPhone с телеобъективными кадрами спортивной трансляции и моментами фан-кама.
 
-<a href="https://x.com/meng_dagg695/status/2058191084157874248"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="Влог влиятельного лица на бейсбольном стадионе Токио" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="Влог влиятельного лица на бейсбольном стадионе Токио" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/e700a43b111e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -254,9 +254,9 @@ ASMR звук кофе
 
 **Описание:** Монструозная мутировавшая акула с светящимися шрамами вырывается из затопленных улиц мегагорода, утопленного в урагане, поглощая бронетранспортёры и разрушая небоскрёбы, пока молнии бушуют над головой.
 
-<a href="https://x.com/CharaspowerAI/status/2058186210854490416"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="Мутировавшая акула поглощает затопленный мегагород" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="Мутировавшая акула поглощает затопленный мегагород" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1de6cf65e9b0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -275,9 +275,9 @@ ASMR звук кофе
 
 **Описание:** Уставшая молодая женщина трансформируется после укуса Billy's Power Protein Bar, обретая четкость фокуса, силу в спортзале и уверенную энергию через кинематографический монтаж с эффектами светящейся трансформации.
 
-<a href="https://x.com/jji1jj/status/2058155607572553891"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="Реклама Billy's Power Protein Bar" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="Реклама Billy's Power Protein Bar" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/342a079112a4.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -349,9 +349,9 @@ ASMR звук кофе
 
 **Описание:** Аниме невеста готовится к утру своей свадьбы в залитом солнцем помещении ожидания, проходя через примерку платья, шнуровку корсета, укладку фаты и надевание аксессуаров перед тем, как направиться к церемонии.
 
-<a href="https://x.com/YaReYaRu30Life/status/2058117100993175847"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="Аниме Невеста: Подготовка к Свадьбе" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="Аниме Невеста: Подготовка к Свадьбе" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/de9eac3f21c0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -438,9 +438,9 @@ ASMR звук кофе
 
 **Описание:** Премиальная плавающая фотография еды с композицией шаурмы на бесшовном белом студийном фоне, с подвешенными ингредиентами, мягкими тенями и четким макро освещением в редакционном стиле 8K.
 
-<a href="https://x.com/HumanBeing34061/status/2058081051692699917"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="Плавающая шаурма Премиальная коммерческая еда" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="Плавающая шаурма Премиальная коммерческая еда" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/40828f2339e2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -465,9 +465,9 @@ ASMR звук кофе
 
 **Описание:** Корейская девушка печет домашний соленый хлеб в уютной кухне, залитой солнечным светом, замешивая тесто, заворачивая масло внутрь и вытаскивая парные золотистые буханки из светящегося духового шкафа перед счастливым укусом.
 
-<a href="https://x.com/SimplyAnnisa/status/2058068924806160785"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="Уютный корейский влог о выпечке соленого хлеба" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="Уютный корейский влог о выпечке соленого хлеба" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/82e0f69d1668.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -494,9 +494,9 @@ ASMR звук кофе
 
 **Описание:** Замаскированный стрелок, стреляющий черно-белыми энергетическими болтами, сражается с ловким мечником с оранжевым лезвием в заброшенном киберпанковском торговом центре, обмениваясь бегом по стенам, телепортациями и столкновениями в буллет-тайме.
 
-<a href="https://x.com/colossalmeiraz/status/2057984427662233646"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="Киберпанковский Молл: Дуэль Стрелка и Мечника" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="Киберпанковский Молл: Дуэль Стрелка и Мечника" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/209c8edd0990.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -533,9 +533,9 @@ ASMR звук кофе
 
 **Описание:** Зевс, Посейдон и Аид выступают как стилизованное фэнтезийное джазовое трио в небесном лаундже в стиле ар-деко, играя на саксофоне с молниями, гитаре из океанической энергии и поя через живописные мифологические визуалы.
 
-<a href="https://x.com/craftian_keskin/status/2057803161742545351"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="Выступление джазового трио олимпийских богов" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="Выступление джазового трио олимпийских богов" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/2d3d322f6d9e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -587,9 +587,9 @@ ASMR звук кофе
 
 **Описание:** Аниме-персонаж спокойно готовит чашку рамена NIPPON в одиночестве на пне в солнечном хвойном лесу, запечатленный через макросъемку каждого детали от зажигания до всасывания.
 
-<a href="https://x.com/studio_oneroom/status/2057763237790453863"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="Лесной Рамен: Аниме Кулинарный Ритуал" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="Лесной Рамен: Аниме Кулинарный Ритуал" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/5e3d87896e59.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -635,9 +635,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Причудливое светящееся лесное существо замечает oversized волшебную ягоду, гонится за ней через мох и светлячков после столкновения с грибом, затем ловит её и исполняет маленький танец победы.
 
-<a href="https://x.com/umesh_ai/status/2057711837052064215"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="Приключение светящейся ягоды лесного существа" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="Приключение светящейся ягоды лесного существа" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/4f6dde901436.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -653,9 +653,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Сырой ручной стиль iPhone-погони за паровой женщиной с мечом, которая садится на гигантский дирижабль, разрезает инопланетян во время взрывов, пинает врагов в замедленном режиме и спускается под паровым парашютом.
 
-<a href="https://x.com/john87445528/status/2057596282173305004"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="Воздушная битва на паровом дирижабле" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="Воздушная битва на паровом дирижабле" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d6aac7439543.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -671,9 +671,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Молодой человек возвращается домой и находит мускулистого бога шакалов Анубиса, развалившегося на его кровати; чесание за ухом бога вызывает у него неконтролируемый смех, нарушая его спокойствие.
 
-<a href="https://x.com/migrok293703/status/2057586735597375803"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="Визит Анубиса: Щекотливый Бог" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="Визит Анубиса: Щекотливый Бог" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8abc06c20b93.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -689,9 +689,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Крупный план кинематографичного средневекового боя, где бронированные рыцари сражаются с гигантским волком в залитом солнцем лесу, с чудовищем, топчущим, кусащим и бросающим солдат в воздух среди падающих деревьев и пыли.
 
-<a href="https://x.com/Artsvisiongb/status/2057580247885721690"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="Средневековые Рыцари против Гигантского Волка" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="Средневековые Рыцари против Гигантского Волка" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3eaa764f0dd9.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -707,9 +707,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Высокотехнологичный исследовательский подводный аппарат убегает через биолюминесцентный глубоководный каньон, преследуемый колоссальным доисторическим хищником, в одном непрерывном кинематографическом кадре, заканчивающемся вертикальным побегом вверх.
 
-<a href="https://x.com/IqraSaifiii/status/2057556032457678880"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="Погоня подводного аппарата: Побег от бездушного хищника" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="Погоня подводного аппарата: Побег от бездушного хищника" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/a46357b24e35.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -725,9 +725,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Курьер мчится по обрушивающемуся прибрежному мегагороду, пока штормовой титан, колосс лавы и океанский левиафан разрывают горизонт, сталкиваясь в единой кульминационной многокомпонентной ударной волне.
 
-<a href="https://x.com/LudovicCreator/status/2057536938278572529"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="Бег курьера: Столкновение трех титанов" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="Бег курьера: Столкновение трех титанов" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3d2d5eb50777.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -745,9 +745,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Футуристический глубоководный дайвер скользит через светящуюся биолюминесцентную бездну с медузами, анемонами и серебряными рыбами, наконец, обнаруживая древнее заросшее кораблекрушение, окруженное объемным светом.
 
-<a href="https://x.com/john_my07/status/2057486242649133097"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="Биолюминесцентная Бездна: Погружение к Кораблекрушению" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="Биолюминесцентная Бездна: Погружение к Кораблекрушению" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8d78faf435f3.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -765,9 +765,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Сосредоточенный снайпер, скрывающийся в разрушенной башне пустоши, отслеживает конвой через свой прицел, делает один точный выстрел, запускающий цепную реакцию взрывов, затем тихо опускает оружие.
 
-<a href="https://x.com/CharaspowerAI/status/2057468988620231046"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="Одинокий снайпер: Удар по конвою в пустоши" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="Одинокий снайпер: Удар по конвою в пустоши" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d4f78af28f8f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -786,9 +786,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Эмоциональный кинематографический трейлер, следящий за молодой женщиной, воспитывающей крошечного испуганного жеребёнка в сарае на рассвете, тренируясь вместе в течение сезонов, пока они не станут партнёрами-чемпионами в скачках.
 
-<a href="https://x.com/heyfatema/status/2057401743114383831"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="От жеребёнка до чемпиона: Трейлер о тренировке лошадей" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="От жеребёнка до чемпиона: Трейлер о тренировке лошадей" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/665da84f45e8.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -804,9 +804,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Темная, премиальная 15-секундная кинематографическая реклама для мужского одеколона NOIR ATLAS, с черной стеклянной бутылкой с золотыми деталями, закручивающимся дымом, замедленными раскрытиями и мрачными огнями ночного города.
 
-<a href="https://x.com/maarcoofdezz/status/2057371189207584943"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS: Реклама роскошного одеколона" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS: Реклама роскошного одеколона" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1dd876bc6770.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -822,9 +822,9 @@ cut17: Кадр по пояс с диагонального бокового р�
 
 **Описание:** Аниме-ресепшионист Бюро кастинга в антикварной маске идет к выходным воротам, ставит свою маску на латунный считыватель, а затем проходит через деревянные двери в вечерний закат.
 
-<a href="https://x.com/Toshi_nyaruo_AI/status/2057371056063553628"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="Выход Бюро кастинга: Аниме-клерк в маске" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="Выход Бюро кастинга: Аниме-клерк в маске" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/f1d87e5b1060.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -907,9 +907,9 @@ sfx на [9.0s]: тяжелый скрип открывающейся двери
 
 **Описание:** Чтение поэзии заканчивается, когда читатель в черной рубашке и участник в красном худи пожимают руки, захваченные драматично через частые быстрые склейки и динамичные углы камеры, включая широкие виды с высоты на пейзаж.
 
-<a href="https://x.com/koheii/status/2057366338075779578"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="Чтение поэзии: Заключительное рукопожатие" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="Чтение поэзии: Заключительное рукопожатие" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/6b1a96d0a8e6.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -925,9 +925,9 @@ sfx на [9.0s]: тяжелый скрип открывающейся двери
 
 **Описание:** POV фонарика запечатлевает, как огромный гиппо бросается на маленькую лодку ночью, с криками, упавшими фонарями, вращающимся хаосом света и внезапной темнотой, заканчивающейся одним тяжелым брызгом.
 
-<a href="https://x.com/rahulnanda86/status/2057209986548421005"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="Атака гиппо: хаос на лодке с POV фонарика" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="Атака гиппо: хаос на лодке с POV фонарика" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/57222ca01b8c.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -1032,9 +1032,9 @@ POV фонарик уже ЗАБЛОКИРОВАН на ОГРОМНОМ ЛИЦ�
 
 **Описание:** Драев, вампир с белыми волосами и светящимися красными глазами, вырывается из теней, чтобы с силой прижать одного гангстера к стене, в то время как он бьет другого в бетон в жестоком ближнем бою.
 
-<a href="https://x.com/Cortex__Visual/status/2057169968660103528"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="Вампир Драев: Блиц в Тени" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="Вампир Драев: Блиц в Тени" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cf9612e598f2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -1050,9 +1050,9 @@ POV фонарик уже ЗАБЛОКИРОВАН на ОГРОМНОМ ЛИЦ�
 
 **Описание:** Побитый агент под прикрытием сражается в коридоре роскошного отеля с неоновым освещением в плавной хореографии gun-fu, разбивая стеклянные стены и обмениваясь выстрелами в упор, прежде чем остаться один среди горящего обломка.
 
-<a href="https://x.com/CharaspowerAI/status/2057106600817557875"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="Агент под прикрытием: Роскошный отель Gun-Fu" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="Агент под прикрытием: Роскошный отель Gun-Fu" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/75d543f2cc4b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -1071,9 +1071,9 @@ POV фонарик уже ЗАБЛОКИРОВАН на ОГРОМНОМ ЛИЦ�
 
 **Описание:** Героиня, движимая местью, начинает свое путешествие через огонь и тьму, чтобы найти ужасный клан Мóгуǐ, который истребил ее семью, сталкиваясь со смертоносными воинами и собственным страхом.
 
-<a href="https://x.com/Elevatestudio3/status/2057090370803273904"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="Клан Мóгуǐ: Трейлер мести героя" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="Клан Мóгуǐ: Трейлер мести героя" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/02223aa2b8a7.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -1089,9 +1089,9 @@ POV фонарик уже ЗАБЛОКИРОВАН на ОГРОМНОМ ЛИЦ�
 
 **Описание:** Высокоэнергетический баскетбольный матч между командами Собаки и Коты, где главный герой получает пас, дриблит мимо защитников через динамичные многоугловые кадры и завершает мощным слэм-данком.
 
-<a href="https://x.com/ai_animer/status/2057089104521924777"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="Слэм-данк: Собаки против Котов в баскетболе" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="Слэм-данк: Собаки против Котов в баскетболе" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/772857f9a93e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -1107,9 +1107,9 @@ POV фонарик уже ЗАБЛОКИРОВАН на ОГРОМНОМ ЛИЦ�
 
 **Описание:** Женщина с мечом сражается с огромным белым медведем на замерзшем льду, затем бесшовное монтажное склеивание показывает, что это было VR, когда она снимает гарнитуру в своей гостиной.
 
-<a href="https://x.com/itsphotogptai/status/2057039315331690930"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="Белый медведь VR: Разоблачение монтажного склеивания" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="Белый медведь VR: Разоблачение монтажного склеивания" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/758e195d461f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -1133,9 +1133,9 @@ POV фонарик уже ЗАБЛОКИРОВАН на ОГРОМНОМ ЛИЦ�
 
 **Описание:** Брюнетка в легком цветочном платье наслаждается охлажденной банкой Summer Club Pogmosa на тропическом пляже, от открытия до кинематографического тоста на закате.
 
-<a href="https://x.com/aaliya_va/status/2057012397710213407"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="Реклама Summer Club Pogmosa на Тропическом Пляже" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="Реклама Summer Club Pogmosa на Тропическом Пляже" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/86efc72ec141.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 
@@ -1190,9 +1190,9 @@ POV фонарик уже ЗАБЛОКИРОВАН на ОГРОМНОМ ЛИЦ�
 
 **Описание:** Человек-боец сражается с мощным гуманоидным ИИ-роботом внутри высокотехнологичного комплекса, обмениваясь ударами ударной волны, искрящимися металлическими ударами и замедленными завершающими движениями в стиле блокбастера научной фантастики.
 
-<a href="https://x.com/Itswsm105f/status/2056967677994795446"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="Человек против ИИ-робота: Научно-фантастическая драка" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="Человек против ИИ-робота: Научно-фантастическая драка" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1184c145832b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://img.shields.io/badge/%E2%96%B6%20%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE-FF0000?style=for-the-badge&logoColor=white" alt="Смотреть видео" /></a>
 
 **Промпт:**
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" />
+<a href="https://www.cuty.ai/prompts/seedance-2"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" /></a>
 
 # 🎬 Awesome Seedance 2.0 Prompts
 
@@ -61,9 +61,9 @@ Lo que hace excepcionalmente bien:
 
 **Descripción:** Una colosal pared negra avanza silenciosamente a través del desierto hacia una megaciudad al atardecer, provocando pánico, antes de detenerse misteriosamente y disolverse en niebla mientras los electrónicos fallan.
 
-<a href="https://x.com/AllaAisling/status/2058319311635353837"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="La Pared en Movimiento: Apocalipsis de la Megaciudad Desértica" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="La Pared en Movimiento: Apocalipsis de la Megaciudad Desértica" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3580dc9f3b56.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -94,9 +94,9 @@ Ultra cinematográfico thriller de misterio de ciencia ficción, visuales a gran
 
 **Descripción:** Un barista extrae un espresso sin fondo, espuma microespuma sedosa y vierte intrincado arte latte de caballo galopante en un café iluminado por el sol, terminando con una revelación cinematográfica de enfoque de estante.
 
-<a href="https://x.com/EricoolWong/status/2058318221414109445"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="Barista Cinemático: Arte Latte de Caballo Galopante" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="Barista Cinemático: Arte Latte de Caballo Galopante" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/479578e2ec87.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -172,9 +172,9 @@ simulación de líquido de alta detalle
 
 **Descripción:** Un bailarín solitario realiza una coreografía surrealista sobre un océano de mercurio reflectante dentro de un vacío negro, donde ondas, gotas flotantes, doppelgängers espejados y gravedad colapsante doblan la realidad.
 
-<a href="https://x.com/LudovicCreator/status/2058265477982384185"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="Danza de Mercurio Líquido en el Vacío" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="Danza de Mercurio Líquido en el Vacío" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/c6bce1ee1685.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -204,9 +204,9 @@ Estilo: surrealismo ultra cinematográfico, simulación de física de mercurio l
 
 **Descripción:** Una piloto de estilo anime realiza wheelies, patrones en S, stoppies y poses dramáticas de deslizamiento lateral a través de una carretera nublada, capturada a través de ángulos bajos, tomas aéreas de dron y seguimiento con gimbal.
 
-<a href="https://x.com/jpsky23/status/2058258554931618161"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="Acrobacias de Motocicleta en Autopista Anime" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="Acrobacias de Motocicleta en Autopista Anime" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cda7f2970c41.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -236,9 +236,9 @@ Tonos cinematográficos, incluso luz de día nublado, luz difusa, gradación de 
 
 **Descripción:** Una influencer japonesa de 21 años documenta una noche de verano húmeda en un estadio de béisbol brillante, combinando vlogs de selfies de iPhone con tomas telefoto de transmisión deportiva y momentos de cámara de fan.
 
-<a href="https://x.com/meng_dagg695/status/2058191084157874248"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="Vlog de Influencer en el Estadio de Béisbol de Tokio" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="Vlog de Influencer en el Estadio de Béisbol de Tokio" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/e700a43b111e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -254,9 +254,9 @@ Crea un vlog cinematográfico ultra-realista de 15 segundos de un influencer amb
 
 **Descripción:** Un monstruoso tiburón mutante con cicatrices brillantes emerge de las calles inundadas de una megaciudad ahogada por un huracán, tragándose vehículos blindados y demolando rascacielos mientras los rayos rugen arriba.
 
-<a href="https://x.com/CharaspowerAI/status/2058186210854490416"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="Tiburón Mutante Devora Megaciudad Inundada" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="Tiburón Mutante Devora Megaciudad Inundada" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1de6cf65e9b0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -275,9 +275,9 @@ Comienza con un seguimiento submarino a través de calles oscuras inundadas, ten
 
 **Descripción:** Una joven cansada se transforma después de morder la Billy's Power Protein Bar, ganando enfoque agudo, fuerza en el gimnasio y energía confiada a través de un montaje cinematográfico con efectos de transformación resplandecientes.
 
-<a href="https://x.com/jji1jj/status/2058155607572553891"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="Comercial de Billy's Power Protein Bar" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="Comercial de Billy's Power Protein Bar" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/342a079112a4.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -349,9 +349,9 @@ Mantener la estética comercial premium (estilo Nike + sensación de anuncio de 
 
 **Descripción:** Una novia anime se prepara para la mañana de su boda en una sala de espera iluminada por el sol, avanzando a través de la prueba del vestido, el ajuste del corsé, la colocación del velo y los accesorios antes de dirigirse hacia la ceremonia.
 
-<a href="https://x.com/YaReYaRu30Life/status/2058117100993175847"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="Novia Anime: Preparativos para el Día de la Boda" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="Novia Anime: Preparativos para el Día de la Boda" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/de9eac3f21c0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -438,9 +438,9 @@ Termina con una sensación persistente como la escena final de un anime teatral.
 
 **Descripción:** Fotografía de alimentos premium flotantes de una composición de héroe de shawarma sobre un fondo de estudio blanco continuo, con ingredientes suspendidos, sombras suaves y una iluminación macro nítida en estilo editorial 8K.
 
-<a href="https://x.com/HumanBeing34061/status/2058081051692699917"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="Shawarma Flotante Fotografía Comercial Premium" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="Shawarma Flotante Fotografía Comercial Premium" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/40828f2339e2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -465,9 +465,9 @@ Fotorealista, ultra alta resolución 8K
 
 **Descripción:** Una chica coreana hornea pan salado casero en una cocina iluminada por el sol, amasando masa, enrollando mantequilla dentro y sacando hogazas doradas humeantes del horno resplandeciente antes de dar un bocado feliz.
 
-<a href="https://x.com/SimplyAnnisa/status/2058068924806160785"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="Vlog Acogedor de Horneado de Pan Salado Coreano" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="Vlog Acogedor de Horneado de Pan Salado Coreano" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/82e0f69d1668.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -494,9 +494,9 @@ Iluminación cinematográfica cálida, transiciones suaves, textura realista del
 
 **Descripción:** Un gunner enmascarado disparando proyectiles de energía en blanco y negro se enfrenta a un ágil espadachín de espada naranja a través de un centro comercial cyberpunk abandonado, intercambiando carreras por las paredes, dashes de teletransporte y choques en cámara lenta.
 
-<a href="https://x.com/colossalmeiraz/status/2057984427662233646"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="Centro Comercial Cyberpunk: Duelo entre Gunner y Blader" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="Centro Comercial Cyberpunk: Duelo entre Gunner y Blader" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/209c8edd0990.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -533,9 +533,9 @@ Los proyectiles de energía presentan núcleos negros, texturas de relámpago bl
 
 **Descripción:** Zeus, Poseidón y Hades actúan como un trío de jazz de fantasía estilizada en un lounge celestial art-deco, tocando un saxofón relámpago, guitarra de energía oceánica y cantando a través de visuales mitológicos pictóricos.
 
-<a href="https://x.com/craftian_keskin/status/2057803161742545351"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="Actuación del Trío de Jazz de los Dioses Olímpicos" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="Actuación del Trío de Jazz de los Dioses Olímpicos" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/2d3d322f6d9e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -587,9 +587,9 @@ Suave música de jazz de fantasía, melodía mágica de saxofón, riffs elegante
 
 **Descripción:** Un personaje de anime prepara tranquilamente ramen en taza NIPPON solo en un tocón de árbol en un bosque de coníferas iluminado por el sol, capturado a través de tomas macro de cada detalle desde la ignición hasta el sorbo.
 
-<a href="https://x.com/studio_oneroom/status/2057763237790453863"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="Ramen en Taza en el Bosque: Ritual de Cocina Anime" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="Ramen en Taza en el Bosque: Ritual de Cocina Anime" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/5e3d87896e59.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -635,9 +635,9 @@ corte17: Toma de busto desde una vista lateral diagonal. Suspirando y mirando va
 
 **Descripción:** Una criatura del bosque brillante y caprichosa ve una baya mágica sobredimensionada, la persigue a través de musgo y luciérnagas después de chocar con un hongo, luego la atrapa y realiza un pequeño baile de victoria.
 
-<a href="https://x.com/umesh_ai/status/2057711837052064215"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="La Aventura de la Baya Brillante de la Criatura del Bosque" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="La Aventura de la Baya Brillante de la Criatura del Bosque" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/4f6dde901436.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -653,9 +653,9 @@ Anima la linda criatura del bosque en una escena de comedia caprichosa: ve una b
 
 **Descripción:** Una persecución cruda al estilo de iPhone en mano de una mujer espada steampunk abordando un gigantesco dirigible, cortando a través de alienígenas en medio de explosiones, pateando enemigos en cámara lenta y descendiendo bajo un paracaídas de vapor.
 
-<a href="https://x.com/john87445528/status/2057596282173305004"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="Batalla Aérea de Dirigibles Steampunk en Mano" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="Batalla Aérea de Dirigibles Steampunk en Mano" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d6aac7439543.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -671,9 +671,9 @@ Presentado en un estilo de video en mano, crudo y sin editar, con todos los ajus
 
 **Descripción:** Un joven regresa a casa y encuentra al musculoso dios chacal Anubis descansando en su cama; acariciar detrás de la oreja de la deidad lo hace reír incontrolablemente, rompiendo su compostura.
 
-<a href="https://x.com/migrok293703/status/2057586735597375803"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="Visita de Anubis: El Dios Cosquilloso" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="Visita de Anubis: El Dios Cosquilloso" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8abc06c20b93.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -689,9 +689,9 @@ Estilo de animación 3D chino moderno. Escena 1: Seguimos a un joven ordinario r
 
 **Descripción:** Combate cinematográfico en primer plano mientras caballeros armados luchan contra un gigantesco lobo en un bosque iluminado por el sol, con la bestia pisoteando, mordiendo y lanzando soldados por los aires en medio de árboles que caen y polvo.
 
-<a href="https://x.com/Artsvisiongb/status/2057580247885721690"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="Caballeros Medievales vs Lobo Gigante" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="Caballeros Medievales vs Lobo Gigante" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3eaa764f0dd9.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -707,9 +707,9 @@ la cámara está temblando, primer plano de batallas medievales dinámicas, los 
 
 **Descripción:** Un submarino de investigación de alta tecnología huye a través de un cañón bioluminiscente en el fondo del mar, perseguido por un colosal depredador prehistórico, en una toma cinematográfica ininterrumpida que termina con una escapada vertical hacia arriba.
 
-<a href="https://x.com/IqraSaifiii/status/2057556032457678880"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="Persecución Submarina: Escape del Depredador Abisal" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="Persecución Submarina: Escape del Depredador Abisal" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/a46357b24e35.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -725,9 +725,9 @@ Secuencia de acción cinematográfica hiperrealista de 15 segundos en una verdad
 
 **Descripción:** Un mensajero corre a través de una megaciudad costera en colapso mientras un titán de tormenta, un coloso de lava y un leviatán oceánico desgarran el horizonte, colisionando en una única onda de choque climática de múltiples elementos.
 
-<a href="https://x.com/LudovicCreator/status/2057536938278572529"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="La Carrera del Mensajero: Colisión de Tres Titanes" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="La Carrera del Mensajero: Colisión de Tres Titanes" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3d2d5eb50777.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -745,9 +745,9 @@ Renderizado con simulación ultra-realista de múltiples elementos, nubes volum�
 
 **Descripción:** Un buceador futurista de aguas profundas se desliza a través de un abismo bioluminiscente brillante con medusas, anémonas y peces plateados, descubriendo finalmente un antiguo naufragio cubierto de vegetación iluminado por luz volumétrica.
 
-<a href="https://x.com/john_my07/status/2057486242649133097"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="Abismo Bioluminiscente: Buceo en Naufragio de Aguas Profundas" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="Abismo Bioluminiscente: Buceo en Naufragio de Aguas Profundas" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8d78faf435f3.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -765,9 +765,9 @@ Cerca del fondo del océano, el explorador descubre un enorme naufragio antiguo 
 
 **Descripción:** Un francotirador concentrado escondido en una torre en ruinas del yermo rastrea un convoy a través de su mira, dispara un tiro preciso que desencadena una explosión en cadena, luego baja su arma en silencio.
 
-<a href="https://x.com/CharaspowerAI/status/2057468988620231046"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="Francotirador Solitario: Ataque al Convoy del Yermo" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="Francotirador Solitario: Ataque al Convoy del Yermo" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d4f78af28f8f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -786,9 +786,9 @@ Acercamiento lento a la reflexión del ojo del francotirador, transición a la v
 
 **Descripción:** Un tráiler cinematográfico emocional que sigue a una joven criando a un pequeño potrillo asustado en un granero al amanecer, entrenando juntos a lo largo de las estaciones hasta que se convierten en compañeros campeones de carreras.
 
-<a href="https://x.com/heyfatema/status/2057401743114383831"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="De Potrillo a Campeón: Tráiler de Entrenamiento de Caballos" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="De Potrillo a Campeón: Tráiler de Entrenamiento de Caballos" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/665da84f45e8.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -804,9 +804,9 @@ Tráiler cinematográfico emocional de entrenamiento de caballos, siguiendo a un
 
 **Descripción:** Un oscuro y premium anuncio cinematográfico de 15 segundos para la colonia masculina NOIR ATLAS, que presenta una botella de vidrio negro con detalles dorados, humo en espiral, revelaciones en cámara lenta y luces de la ciudad nocturna.
 
-<a href="https://x.com/maarcoofdezz/status/2057371189207584943"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS: Anuncio de Colonia de Lujo" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS: Anuncio de Colonia de Lujo" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1dd876bc6770.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -822,9 +822,9 @@ Crea un anuncio de lujo fotorealista de 15 segundos para la colonia masculina NO
 
 **Descripción:** Una recepcionista de la Oficina de Casting de anime con una máscara antigua camina hacia la puerta de salida, sella su máscara en el lector de latón y luego pasa a través de puertas de madera hacia el atardecer de la tarde.
 
-<a href="https://x.com/Toshi_nyaruo_AI/status/2057371056063553628"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="Salida de la Oficina de Casting: Empleada de Anime enmascarada" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="Salida de la Oficina de Casting: Empleada de Anime enmascarada" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/f1d87e5b1060.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -907,9 +907,9 @@ interior con luz de lámpara eléctrica cálida, luz cálida del atardecer a tra
 
 **Descripción:** Una lectura de poesía termina cuando un lector con camisa negra y un participante con sudadera roja se dan la mano, capturado de manera dramática a través de cortes rápidos frecuentes y ángulos de cámara dinámicos, incluyendo vistas paisajísticas en ángulo alto.
 
-<a href="https://x.com/koheii/status/2057366338075779578"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="Lectura de Poesía: Apretón de Manos Final" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="Lectura de Poesía: Apretón de Manos Final" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/6b1a96d0a8e6.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -925,9 +925,9 @@ interior con luz de lámpara eléctrica cálida, luz cálida del atardecer a tra
 
 **Descripción:** Una POV de linterna captura un hipopótamo masivo lanzándose hacia un pequeño bote en la noche, con gritos, luces caídas, caos de haz giratorio y un apagón repentino que termina en un pesado salpicón.
 
-<a href="https://x.com/rahulnanda86/status/2057209986548421005"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="Ataque de Hipopótamo: Caos en el Bote desde la POV de la Linterna" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="Ataque de Hipopótamo: Caos en el Bote desde la POV de la Linterna" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/57222ca01b8c.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -1032,9 +1032,9 @@ La cara del hipopótamo ya en el haz de la linterna en el primer cuadro — sin 
 
 **Descripción:** Draev, un vampiro de cabello blanco con ojos rojos brillantes, irrumpe desde las sombras para golpear a un gánster contra una pared mientras patea a otro hacia el concreto en brutales artes marciales de combate cuerpo a cuerpo.
 
-<a href="https://x.com/Cortex__Visual/status/2057169968660103528"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="Vampiro Draev: Combate Blitz en la Sombra" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="Vampiro Draev: Combate Blitz en la Sombra" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cf9612e598f2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -1050,9 +1050,9 @@ Toma de acción a alta velocidad. Desde las sombras, DRAEV con su cabello blanco
 
 **Descripción:** Un agente encubierto magullado lucha a través de un pasillo de hotel de lujo iluminado con neón en una coreografía de gun-fu fluida, rompiendo paredes de vidrio e intercambiando disparos a quemarropa antes de quedarse solo en medio de los escombros en llamas.
 
-<a href="https://x.com/CharaspowerAI/status/2057106600817557875"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="Agente Encubierto: Gun-Fu en Hotel de Lujo" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="Agente Encubierto: Gun-Fu en Hotel de Lujo" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/75d543f2cc4b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -1071,9 +1071,9 @@ Comienza con un empuje cinematográfico lento desde atrás, tensión sutil en ma
 
 **Descripción:** Una heroína impulsada por la venganza comienza su viaje a través del fuego y la oscuridad para cazar al aterrador clan Móguǐ que masacró a su familia, enfrentándose a guerreros mortales y a su propio miedo.
 
-<a href="https://x.com/Elevatestudio3/status/2057090370803273904"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="Clan Móguǐ: Tráiler de la Venganza de la Heroína" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="Clan Móguǐ: Tráiler de la Venganza de la Heroína" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/02223aa2b8a7.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -1089,9 +1089,9 @@ En un mundo consumido por el fuego, la traición y la oscuridad, una heroína co
 
 **Descripción:** Un juego de baloncesto de alta energía entre los equipos Perros y Gatos, donde el protagonista recibe un pase, dribla pastando defensores a través de dinámicas tomas de múltiples ángulos, y finaliza con un poderoso mate.
 
-<a href="https://x.com/ai_animer/status/2057089104521924777"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="Mate: Perros vs Gatos Baloncesto" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="Mate: Perros vs Gatos Baloncesto" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/772857f9a93e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -1107,9 +1107,9 @@ Un juego de baloncesto. [Image 1] recibe un pase de un compañero de equipo. Com
 
 **Descripción:** Una mujer portando una espada lucha contra un enorme oso polar sobre hielo congelado, luego un corte de coincidencia sin costuras revela que era VR mientras se quita el visor en su sala de estar.
 
-<a href="https://x.com/itsphotogptai/status/2057039315331690930"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="Oso Polar VR: Revelación de Corte de Coincidencia" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="Oso Polar VR: Revelación de Corte de Coincidencia" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/758e195d461f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -1132,9 +1132,9 @@ Línea de tiempo:
 
 **Descripción:** Una mujer castaña en un vestido floral fluido disfruta de una lata fría de Summer Club Pogmosa a través de escenas de playa tropical, desde abrirla hasta un brindis cinematográfico al atardecer.
 
-<a href="https://x.com/aaliya_va/status/2057012397710213407"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="Anuncio de Playa Tropical de Summer Club Pogmosa" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="Anuncio de Playa Tropical de Summer Club Pogmosa" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/86efc72ec141.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 
@@ -1189,9 +1189,9 @@ Anuncio de bebida premium que termina con la revelación del logo y el resplando
 
 **Descripción:** Un luchador humano combate contra un poderoso robot humanoide de IA dentro de una instalación de alta tecnología, intercambiando puñetazos de ondas de choque, impactos metálicos chispeantes y movimientos finales en cámara lenta al estilo de un gran éxito de ciencia ficción.
 
-<a href="https://x.com/Itswsm105f/status/2056967677994795446"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="Humano vs Robot IA: Pelea de Ciencia Ficción" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="Humano vs Robot IA: Pelea de Ciencia Ficción" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1184c145832b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://img.shields.io/badge/%E2%96%B6%20Ver%20v%C3%ADdeo-FF0000?style=for-the-badge&logoColor=white" alt="Ver vídeo" /></a>
 
 **Prompt:**
 

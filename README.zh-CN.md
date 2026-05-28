@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" />
+<a href="https://www.cuty.ai/prompts/seedance-2"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" /></a>
 
 # 🎬 Awesome Seedance 2.0 Prompts
 
@@ -61,9 +61,9 @@
 
 **描述：** 一面巨大的黑色墙壁无声地向日落超级城市推进，引发恐慌，随后神秘地停止并在电子设备故障时溶解成雾气。
 
-<a href="https://x.com/AllaAisling/status/2058319311635353837"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="移动的墙：沙漠超级城市的末日" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="移动的墙：沙漠超级城市的末日" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3580dc9f3b56.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -94,9 +94,9 @@
 
 **描述：** 一位咖啡师在阳光明媚的咖啡馆中拉出无底浓缩咖啡，打发丝滑的微泡沫，并倒出复杂的奔跑马拿铁艺术，最后以电影感的景深对焦揭示结束。
 
-<a href="https://x.com/EricoolWong/status/2058318221414109445"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="电影感咖啡师：奔跑的马拿铁艺术" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="电影感咖啡师：奔跑的马拿铁艺术" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/479578e2ec87.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -172,9 +172,9 @@ ASMR咖啡声
 
 **描述：** 一位孤独的舞者在黑暗虚空中的反射汞海洋上表演超现实的编排，涟漪、漂浮的水滴、镜面双胞胎和崩溃的重力扭曲现实。
 
-<a href="https://x.com/LudovicCreator/status/2058265477982384185"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="虚空中的液态汞舞蹈" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="虚空中的液态汞舞蹈" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/c6bce1ee1685.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -204,9 +204,9 @@ ASMR咖啡声
 
 **描述：** 一位动漫风格的骑手在阴云密布的高速公路上表演轮胎竖起、S形穿梭、急停和戏剧性的侧滑姿势，通过低角度、无人机俯拍和云台跟踪捕捉。
 
-<a href="https://x.com/jpsky23/status/2058258554931618161"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="动漫高速公路摩托车特技" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="动漫高速公路摩托车特技" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cda7f2970c41.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -236,9 +236,9 @@ ASMR咖啡声
 
 **描述：** 一位21岁的日本网红记录了一个潮湿的夏夜，在一个发光的棒球场，融合了iPhone自拍视频博客与体育转播长焦镜头和粉丝摄像头时刻。
 
-<a href="https://x.com/meng_dagg695/status/2058191084157874248"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="东京棒球场网红视频" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="东京棒球场网红视频" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/e700a43b111e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -254,9 +254,9 @@ ASMR咖啡声
 
 **描述：** 一只怪异的变异鲨鱼从被飓风淹没的超级城市的街道中猛然冲出，吞噬装甲车，摧毁摩天大楼，闪电在上空肆虐。
 
-<a href="https://x.com/CharaspowerAI/status/2058186210854490416"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="变异鲨鱼吞噬被淹没的超级城市" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="变异鲨鱼吞噬被淹没的超级城市" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1de6cf65e9b0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -275,9 +275,9 @@ ASMR咖啡声
 
 **描述：** 一位疲惫的年轻女性在咬了一口Billy's Power Protein Bar后转变，获得敏锐的专注、健身力量和自信的能量，通过带有光辉转变效果的电影蒙太奇展现。
 
-<a href="https://x.com/jji1jj/status/2058155607572553891"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="Billy's Power Protein Bar 广告" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="Billy's Power Protein Bar 广告" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/342a079112a4.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -349,9 +349,9 @@ ASMR咖啡声
 
 **描述：** 一位动漫新娘在阳光明媚的候诊室中准备婚礼早晨，经历试穿婚纱、紧身衣系带、面纱佩戴和配饰，最终走向仪式。
 
-<a href="https://x.com/YaReYaRu30Life/status/2058117100993175847"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="动漫新娘：婚礼日准备" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="动漫新娘：婚礼日准备" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/de9eac3f21c0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -438,9 +438,9 @@ ASMR咖啡声
 
 **描述：** 高端悬浮食品摄影，展示无缝白色摄影棚背景下的沙威玛主角构图，悬浮的食材、柔和的阴影和清晰的宏观灯光，采用8K编辑风格。
 
-<a href="https://x.com/HumanBeing34061/status/2058081051692699917"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="悬浮沙威玛高端食品商业" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="悬浮沙威玛高端食品商业" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/40828f2339e2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -465,9 +465,9 @@ ASMR咖啡声
 
 **描述：** 一个韩国女孩在阳光明媚的舒适厨房里烘焙自制盐面包，揉面团，卷入黄油，从发光的烤箱中取出冒着热气的金色面包，然后开心地咬一口。
 
-<a href="https://x.com/SimplyAnnisa/status/2058068924806160785"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="温馨的韩国盐面包烘焙视频博客" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="温馨的韩国盐面包烘焙视频博客" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/82e0f69d1668.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -494,9 +494,9 @@ ASMR咖啡声
 
 **描述：** 一个戴面具的枪手在废弃的赛博朋克购物中心中发射黑白能量弹，与一个灵活的橙色刀刃剑士进行对决，交换墙面奔跑、瞬移冲刺和子弹时间的冲突。
 
-<a href="https://x.com/colossalmeiraz/status/2057984427662233646"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="赛博朋克购物中心：枪手与刀刃使用者的对决" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="赛博朋克购物中心：枪手与刀刃使用者的对决" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/209c8edd0990.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -533,9 +533,9 @@ ASMR咖啡声
 
 **描述：** 宙斯、波塞冬和哈迪斯在一个天体艺术装饰休息室中作为风格化的幻想爵士三重奏演出，演奏闪电萨克斯风、海洋能量吉他，并通过画意的神话视觉唱歌。
 
-<a href="https://x.com/craftian_keskin/status/2057803161742545351"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="奥林匹斯神爵士三重奏表演" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="奥林匹斯神爵士三重奏表演" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/2d3d322f6d9e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -587,9 +587,9 @@ ASMR咖啡声
 
 **描述：** 一个动漫角色在阳光明媚的针叶林深处，平静地在树桩上准备NIPPON杯面，通过每个细节的宏观镜头捕捉从点燃到啧啧声的过程。
 
-<a href="https://x.com/studio_oneroom/status/2057763237790453863"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="森林杯面：动漫烹饪仪式" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="森林杯面：动漫烹饪仪式" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/5e3d87896e59.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -635,9 +635,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一个奇幻的发光森林生物发现了一个超大的魔法浆果，在撞到一朵蘑菇后追逐它穿过苔藓和萤火虫，然后抓住它并跳起小胜利舞。
 
-<a href="https://x.com/umesh_ai/status/2057711837052064215"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="森林生物的发光浆果冒险" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="森林生物的发光浆果冒险" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/4f6dde901436.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -653,9 +653,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一段原始手持iPhone风格的追逐，讲述一位蒸汽朋克剑士登上巨型飞艇，在爆炸中切割外星人，慢动作踢击敌人，并在蒸汽降落伞下下降。
 
-<a href="https://x.com/john87445528/status/2057596282173305004"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="手持蒸汽朋克飞艇空中战斗" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="手持蒸汽朋克飞艇空中战斗" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d6aac7439543.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -671,9 +671,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一个年轻人回家发现肌肉发达的豺狼神阿努比斯懒洋洋地躺在他的床上；挠神的耳后让他 uncontrollable giggles，打破了他的冷静。
 
-<a href="https://x.com/migrok293703/status/2057586735597375803"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="阿努比斯的拜访：怕痒的神" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="阿努比斯的拜访：怕痒的神" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8abc06c20b93.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -689,9 +689,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 在阳光明媚的森林中，盔甲骑士与巨大的狼进行特写电影战斗，野兽践踏、咬住并将士兵抛向空中，伴随着倒下的树木和尘埃。
 
-<a href="https://x.com/Artsvisiongb/status/2057580247885721690"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="中世纪骑士与巨狼" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="中世纪骑士与巨狼" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3eaa764f0dd9.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -707,9 +707,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一艘高科技研究潜水器在生物发光的深海峡谷中逃离，追逐它的是一只巨大的史前捕食者，整个过程采用一个不间断的电影镜头，以垂直向上的逃脱结束。
 
-<a href="https://x.com/IqraSaifiii/status/2057556032457678880"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="潜水器追逐：深渊捕食者逃脱" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="潜水器追逐：深渊捕食者逃脱" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/a46357b24e35.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -725,9 +725,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一名信使在崩塌的沿海巨型城市中奔跑，风暴泰坦、熔岩巨人和海洋巨兽撕裂天际线，碰撞成一个高潮的多元素冲击波。
 
-<a href="https://x.com/LudovicCreator/status/2057536938278572529"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="信使的奔跑：三位泰坦相撞" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="信使的奔跑：三位泰坦相撞" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3d2d5eb50777.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -745,9 +745,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一位未来派深海潜水员在发光的生物发光深渊中滑行，周围是水母、海葵和银色鱼群，最终发现了一艘被体积光环绕的古老沉船。
 
-<a href="https://x.com/john_my07/status/2057486242649133097"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="生物发光深渊：深海沉船潜水" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="生物发光深渊：深海沉船潜水" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8d78faf435f3.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -765,9 +765,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一名专注的狙击手隐藏在废墟塔楼中，通过瞄准镜追踪车队，开出一枪精准的射击引发连锁爆炸，然后静静放下武器。
 
-<a href="https://x.com/CharaspowerAI/status/2057468988620231046"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="孤独的狙击手：荒原车队打击" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="孤独的狙击手：荒原车队打击" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d4f78af28f8f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -786,9 +786,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一部感人的电影预告片，讲述一位年轻女性在日出马厩中抚养一只小马驹的故事，随着季节的变化共同训练，直到他们成长为冠军赛马搭档。
 
-<a href="https://x.com/heyfatema/status/2057401743114383831"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="从小马驹到冠军：马匹训练预告片" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="从小马驹到冠军：马匹训练预告片" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/665da84f45e8.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -804,9 +804,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一个黑暗、高档的15秒电影广告，宣传NOIR ATLAS男士香水，展示一个黑色玻璃瓶配有金色细节，旋转的烟雾，慢动作揭示，以及情绪化的夜间城市灯光。
 
-<a href="https://x.com/maarcoofdezz/status/2057371189207584943"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS：奢华香水广告" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS：奢华香水广告" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1dd876bc6770.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -822,9 +822,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一位动漫选角局接待员戴着古老面具走向出口门，将面具印章放在黄铜读取器上，然后穿过木门走入黄昏的夕阳中。
 
-<a href="https://x.com/Toshi_nyaruo_AI/status/2057371056063553628"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="选角局出口：戴面具的动漫文员" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="选角局出口：戴面具的动漫文员" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/f1d87e5b1060.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -907,9 +907,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 一场诗歌朗读会结束，穿黑衬衫的朗读者与穿红卫衣的参与者握手，通过频繁的快速剪辑和动态镜头角度戏剧性地捕捉，包括 sweeping high-angle landscape views.
 
-<a href="https://x.com/koheii/status/2057366338075779578"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="诗歌朗读：结束握手" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="诗歌朗读：结束握手" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/6b1a96d0a8e6.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -925,9 +925,9 @@ cut17: 从对角侧面视角的半身镜头。叹气，空洞地凝视远处的�
 
 **描述：** 手电筒视角捕捉到一只巨大的河马在夜间向小船猛扑，伴随着尖叫声、掉落的灯光、旋转的光束混乱，以及以一次沉重的水花结束的突然黑暗。
 
-<a href="https://x.com/rahulnanda86/status/2057209986548421005"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="河马攻击：手电筒视角船上混乱" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="河马攻击：手电筒视角船上混乱" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/57222ca01b8c.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -1032,9 +1032,9 @@ POV手电筒已经锁定在一只巨大的河马脸旁边的小船上。
 
 **描述：** Draev，一个白发红眼的吸血鬼，从阴影中冲出，将一个黑帮分子撞向墙壁，同时旋转踢向另一个吸血鬼，进行残酷的近身武术。
 
-<a href="https://x.com/Cortex__Visual/status/2057169968660103528"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="吸血鬼Draev：阴影闪击战斗" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="吸血鬼Draev：阴影闪击战斗" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cf9612e598f2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -1050,9 +1050,9 @@ POV手电筒已经锁定在一只巨大的河马脸旁边的小船上。
 
 **描述：** 一名受伤的卧底特工在霓虹灯照亮的奢华酒店走廊中进行流畅的枪法舞蹈，砸碎玻璃墙，进行近距离射击，最后独自站在燃烧的残骸中。
 
-<a href="https://x.com/CharaspowerAI/status/2057106600817557875"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="卧底特工：奢华酒店枪法舞蹈" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="卧底特工：奢华酒店枪法舞蹈" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/75d543f2cc4b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -1071,9 +1071,9 @@ POV手电筒已经锁定在一只巨大的河马脸旁边的小船上。
 
 **描述：** 一位以复仇为驱动的女英雄开始了她穿越火焰和黑暗的旅程，追捕屠杀了她家庭的可怕Móguǐ家族，面对致命的战士和她自己的恐惧。
 
-<a href="https://x.com/Elevatestudio3/status/2057090370803273904"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="Móguǐ家族：英雄的复仇预告片" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="Móguǐ家族：英雄的复仇预告片" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/02223aa2b8a7.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -1089,9 +1089,9 @@ POV手电筒已经锁定在一只巨大的河马脸旁边的小船上。
 
 **描述：** 一场高能量的篮球比赛，狗队和猫队对抗，主角接到传球，通过动态多角度镜头运球过人，最后以强力扣篮结束。
 
-<a href="https://x.com/ai_animer/status/2057089104521924777"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="扣篮：狗队对猫队篮球赛" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="扣篮：狗队对猫队篮球赛" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/772857f9a93e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -1107,9 +1107,9 @@ POV手电筒已经锁定在一只巨大的河马脸旁边的小船上。
 
 **描述：** 一位手持剑的女性在冰冻的冰面上与一只巨大的北极熊搏斗，随后无缝的切换镜头揭示这是一场VR体验，她在客厅中摘下头盔。
 
-<a href="https://x.com/itsphotogptai/status/2057039315331690930"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="北极熊VR：切换镜头揭示" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="北极熊VR：切换镜头揭示" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/758e195d461f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -1133,9 +1133,9 @@ POV手电筒已经锁定在一只巨大的河马脸旁边的小船上。
 
 **描述：** 一位棕发女性穿着飘逸的花裙子，在热带海滩场景中享受冰镇的Summer Club Pogmosa罐子，从打开罐子到金色时刻的祝酒。
 
-<a href="https://x.com/aaliya_va/status/2057012397710213407"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="Summer Club Pogmosa 热带海滩广告" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="Summer Club Pogmosa 热带海滩广告" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/86efc72ec141.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 
@@ -1190,9 +1190,9 @@ POV手电筒已经锁定在一只巨大的河马脸旁边的小船上。
 
 **描述：** 一名人类战士在高科技设施中与一台强大的类人AI机器人战斗，交换冲击波拳击，火花四溅的金属碰撞，以及慢动作终结技，呈现大片科幻风格。
 
-<a href="https://x.com/Itswsm105f/status/2056967677994795446"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="人类 vs AI 机器人：科幻搏斗" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="人类 vs AI 机器人：科幻搏斗" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1184c145832b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://img.shields.io/badge/%E2%96%B6%20%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91-FF0000?style=for-the-badge&logoColor=white" alt="观看视频" /></a>
 
 **提示词：**
 

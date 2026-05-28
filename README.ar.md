@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" />
+<a href="https://www.cuty.ai/prompts/seedance-2"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/seedance_2_banner.webp" alt="Awesome Seedance 2.0 Prompts" width="100%" /></a>
 
 # 🎬 Awesome Seedance 2.0 Prompts
 
@@ -67,9 +67,9 @@
 
 **الوصف:** جدار أسود ضخم يتقدم بصمت عبر الصحراء نحو مدينة عملاقة عند غروب الشمس، مما يثير الذعر، قبل أن يتوقف بشكل غامض ويذوب في الضباب بينما تتعطل الأجهزة الإلكترونية.
 
-<a href="https://x.com/AllaAisling/status/2058319311635353837"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="الجدار المتحرك: نهاية مدينة صحراوية" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3580dc9f3b56-cover.webp" alt="الجدار المتحرك: نهاية مدينة صحراوية" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3580dc9f3b56.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=58827573508950"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -100,9 +100,9 @@
 
 **الوصف:** يقوم بارستا بسحب إسبريسو بدون قاع، ويقوم بخفق ميكروفوم حريري، ويصب فن اللاتيه المعقد على شكل حصان جامح في مقهى مضاء بأشعة الشمس، وينتهي بكشف تركيز سينمائي.
 
-<a href="https://x.com/EricoolWong/status/2058318221414109445"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="بارستا سينمائي: فن اللاتيه على شكل حصان جامح" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/479578e2ec87-cover.webp" alt="بارستا سينمائي: فن اللاتيه على شكل حصان جامح" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/479578e2ec87.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=78707303836807"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -178,9 +178,9 @@
 
 **الوصف:** راقصة وحيدة تؤدي رقصات سريالية على محيط زئبقي عاكس داخل فراغ أسود، حيث تنحني التموجات، والقطرات العائمة، والتوائم المرآة، والجاذبية المنهارة الواقع.
 
-<a href="https://x.com/LudovicCreator/status/2058265477982384185"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="رقصة الزئبق السائل في الفراغ" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/c6bce1ee1685-cover.webp" alt="رقصة الزئبق السائل في الفراغ" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/c6bce1ee1685.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=218514546628229"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -210,9 +210,9 @@
 
 **الوصف:** راكبة بأسلوب الأنمي تؤدي حيل الويلي، تتنقل بنمط S، توقفات، وأوضاع انزلاق جانبي درامية عبر طريق سريع ملبد بالغيوم، تم التقاطها من زوايا منخفضة، ولقطات جوية بالطائرة بدون طيار، وتتبع باستخدام الجيمبال.
 
-<a href="https://x.com/jpsky23/status/2058258554931618161"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="حيل دراجة نارية بأسلوب الأنمي على الطريق السريع" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cda7f2970c41-cover.webp" alt="حيل دراجة نارية بأسلوب الأنمي على الطريق السريع" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cda7f2970c41.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=226121213217857"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -242,9 +242,9 @@
 
 **الوصف:** توثق مؤثرة يابانية تبلغ من العمر 21 عامًا ليلة صيفية رطبة في ملعب بيسبول متوهج، تمزج بين مدونات الفيديو السيلفي على آيفون ولقطات تليفزيونية مقربة ولحظات كاميرا المشجعين.
 
-<a href="https://x.com/meng_dagg695/status/2058191084157874248"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="مدونة فيديو مؤثر في ملعب بيسبول بطوكيو" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/e700a43b111e-cover.webp" alt="مدونة فيديو مؤثر في ملعب بيسبول بطوكيو" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/e700a43b111e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=253989941350686"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -260,9 +260,9 @@
 
 **الوصف:** قرش مُتَحَوِّر وحشِي مع ندوب متوهجة ينفجر من شوارع غارقة في مدينة ضخمة غارقة في إعصار، يبتلع المركبات المدرعة ويدمّر ناطحات السحاب بينما يشتعل البرق في الأعلى.
 
-<a href="https://x.com/CharaspowerAI/status/2058186210854490416"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="قرش مُتَحَوِّر يلتهم مدينة ضخمة غارقة" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1de6cf65e9b0-cover.webp" alt="قرش مُتَحَوِّر يلتهم مدينة ضخمة غارقة" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1de6cf65e9b0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32877159246256"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -281,9 +281,9 @@
 
 **الوصف:** تتحول امرأة شابة متعبة بعد قضمة من بار بروتين بيلي، مكتسبة تركيزًا حادًا، وقوة في صالة الألعاب الرياضية، وطاقة واثقة من خلال مونتاج سينمائي مع تأثيرات تحول متوهجة.
 
-<a href="https://x.com/jji1jj/status/2058155607572553891"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="إعلان بار بروتين بيلي" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/342a079112a4-cover.webp" alt="إعلان بار بروتين بيلي" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/342a079112a4.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=57355120218788"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -355,9 +355,9 @@
 
 **الوصف:** تستعد عروس الأنمي لزفافها في غرفة انتظار مضاءة بأشعة الشمس، تتقدم عبر قياس الفستان، ربط الكورسيه، وضع الحجاب، والإكسسوارات قبل التوجه نحو الحفل.
 
-<a href="https://x.com/YaReYaRu30Life/status/2058117100993175847"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="عروس الأنمي: تحضيرات يوم الزفاف" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/de9eac3f21c0-cover.webp" alt="عروس الأنمي: تحضيرات يوم الزفاف" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/de9eac3f21c0.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=244773076017600"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -444,9 +444,9 @@
 
 **الوصف:** تصوير طعام فاخر عائم لتكوين بطل الشاورما على خلفية استوديو بيضاء سلسة، مع مكونات معلقة، وظلال ناعمة، وإضاءة ماكرو حادة بأسلوب تحرير 8K.
 
-<a href="https://x.com/HumanBeing34061/status/2058081051692699917"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="شاورما عائمة للطعام الفاخر التجاري" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/40828f2339e2-cover.webp" alt="شاورما عائمة للطعام الفاخر التجاري" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/40828f2339e2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=70929491376610"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -471,9 +471,9 @@
 
 **الوصف:** فتاة كورية تخبز خبز الملح المنزلي في مطبخ مشمس مريح، تعجن العجين، تدحرج الزبدة بداخله، وتخرج الأرغفة الذهبية البخارية من الفرن المتوهج قبل أن تأخذ قضمة سعيدة.
 
-<a href="https://x.com/SimplyAnnisa/status/2058068924806160785"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="مدونة خبز الملح الكوري المريح" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/82e0f69d1668-cover.webp" alt="مدونة خبز الملح الكوري المريح" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/82e0f69d1668.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=143902721775208"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -500,9 +500,9 @@
 
 **الوصف:** مستخدم بندقية مقنع يطلق قذائف طاقة بالأبيض والأسود يتواجه مع مبارز سريع بسيف برتقالي في مركز تسوق مهجور بأسلوب السايبربانك، متبادلين الجري على الجدران، والانقضاضات، وصراعات الزمن البطيء.
 
-<a href="https://x.com/colossalmeiraz/status/2057984427662233646"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="مول السايبربانك: مواجهة مستخدم البندقية ضد مستخدم الشفرة" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/209c8edd0990-cover.webp" alt="مول السايبربانك: مواجهة مستخدم البندقية ضد مستخدم الشفرة" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/209c8edd0990.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=35856783837584"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -539,9 +539,9 @@
 
 **الوصف:** يؤدي زيوس وبوسيدون وهاديس كفرقة جاز خيالية مصورة في صالة فن ديكو سماوية، يعزفون على ساكسفون يشبه البرق، وغيتار طاقة المحيط، ويغنون من خلال مرئيات أسطورية مصورة.
 
-<a href="https://x.com/craftian_keskin/status/2057803161742545351"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="أداء فرقة جاز الآلهة الأولمبية" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/2d3d322f6d9e-cover.webp" alt="أداء فرقة جاز الآلهة الأولمبية" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/2d3d322f6d9e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=49740858224030"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -593,9 +593,9 @@
 
 **الوصف:** شخصية أنمي تعد نودلز الكوب NIPPON بهدوء بمفردها على جذع شجرة عميق في غابة صنوبرية مضاءة بأشعة الشمس، تم التقاطها من خلال لقطات ماكرو لكل التفاصيل من الاشتعال إلى الشرب.
 
-<a href="https://x.com/studio_oneroom/status/2057763237790453863"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="نودلز الكوب في الغابة: طقوس الطهي في الأنمي" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/5e3d87896e59-cover.webp" alt="نودلز الكوب في الغابة: طقوس الطهي في الأنمي" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/5e3d87896e59.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=103618359946841"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -641,9 +641,9 @@
 
 **الوصف:** مخلوق غابة متلألئ وغريب يكتشف توتًا سحريًا ضخمًا، ويطارده عبر الطحالب واليراعات بعد أن اصطدم بفطر، ثم يمسك به ويؤدي رقصة انتصار صغيرة.
 
-<a href="https://x.com/umesh_ai/status/2057711837052064215"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="مغامرة التوت المتوهج لمخلوق الغابة" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/4f6dde901436-cover.webp" alt="مغامرة التوت المتوهج لمخلوق الغابة" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/4f6dde901436.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=87333304013878"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -659,9 +659,9 @@
 
 **الوصف:** مطاردة يدوية بأسلوب iPhone لمقاتلة ستيمبانك تصعد إلى منطاد ضخم، وتقطع الكائنات الغريبة وسط الانفجارات، وتركل الأعداء في الحركة البطيئة، وتنزل تحت مظلة بخارية.
 
-<a href="https://x.com/john87445528/status/2057596282173305004"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="معركة جوية بمنطاد ستيمبانك محمول" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d6aac7439543-cover.webp" alt="معركة جوية بمنطاد ستيمبانك محمول" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d6aac7439543.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=236028975879491"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -677,9 +677,9 @@
 
 **الوصف:** شاب يعود إلى منزله ليجد الإله الجاكل العضلي أنوبيس مستلقيًا على سريره؛ خدش خلف أذن الإله يجعله يضحك بشكل غير قابل للتحكم مما يكسر هدوءه.
 
-<a href="https://x.com/migrok293703/status/2057586735597375803"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="زيارة أنوبيس: الإله الدغدغ" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8abc06c20b93-cover.webp" alt="زيارة أنوبيس: الإله الدغدغ" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8abc06c20b93.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=152540171864979"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -695,9 +695,9 @@
 
 **الوصف:** قتال سينمائي قريب من العصور الوسطى حيث يقاتل الفرسان المدرعون ذئبًا عملاقًا في غابة مضاءة بأشعة الشمس، مع الوحش الذي يدوس، يعض، ويقذف الجنود في الهواء وسط سقوط الأشجار والغبار.
 
-<a href="https://x.com/Artsvisiongb/status/2057580247885721690"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="فرسان العصور الوسطى ضد الذئب العملاق" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3eaa764f0dd9-cover.webp" alt="فرسان العصور الوسطى ضد الذئب العملاق" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3eaa764f0dd9.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=68901850254809"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -713,9 +713,9 @@
 
 **الوصف:** غواصة بحثية عالية التقنية تهرب عبر وادٍ تحت الماء متألق حيوياً، مطاردةً من قبل مفترس ضخم من عصور ما قبل التاريخ، في لقطة سينمائية واحدة غير منقطعة تنتهي بهروب عمودي للأعلى.
 
-<a href="https://x.com/IqraSaifiii/status/2057556032457678880"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="مطاردة الغواصة: هروب من المفترس الأعماق" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/a46357b24e35-cover.webp" alt="مطاردة الغواصة: هروب من المفترس الأعماق" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/a46357b24e35.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=180746580020789"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -731,9 +731,9 @@
 
 **الوصف:** يركض رسول عبر مدينة ساحلية تنهار بينما يمزق عملاق العاصفة، وعملاق اللافا، وعملاق المحيط الأفق، متصادمين في موجة صدمية متعددة العناصر ذروية واحدة.
 
-<a href="https://x.com/LudovicCreator/status/2057536938278572529"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="ركض الرسول: تصادم ثلاثة عمالقة" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/3d2d5eb50777-cover.webp" alt="ركض الرسول: تصادم ثلاثة عمالقة" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/3d2d5eb50777.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=67265071744887"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -751,9 +751,9 @@
 
 **الوصف:** يغوص غطاس أعماق البحر المستقبلي عبر هاوية مضيئة حيوية مع قناديل البحر، والأنيمون، والأسماك الفضية، ليكتشف في النهاية حطام سفينة قديمة مغطاة بالنمو تحت ضوء حجمي.
 
-<a href="https://x.com/john_my07/status/2057486242649133097"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="هاوية مضيئة: غوص حطام السفينة في أعماق البحر" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/8d78faf435f3-cover.webp" alt="هاوية مضيئة: غوص حطام السفينة في أعماق البحر" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/8d78faf435f3.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=155550745900531"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -771,9 +771,9 @@
 
 **الوصف:** قناص مركز مختبئ في برج متهدم في الأراضي القاحلة يتعقب قافلة من خلال منظاره، يطلق رصاصة دقيقة واحدة تؤدي إلى سلسلة انفجارات، ثم يخفض سلاحه بهدوء.
 
-<a href="https://x.com/CharaspowerAI/status/2057468988620231046"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="قناص وحيد: ضربة قافلة الأراضي القاحلة" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/d4f78af28f8f-cover.webp" alt="قناص وحيد: ضربة قافلة الأراضي القاحلة" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/d4f78af28f8f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=234159653162895"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -792,9 +792,9 @@
 
 **الوصف:** مقطع دعائي سينمائي عاطفي يتبع شابة تربي مهرًا صغيرًا خائفًا في مزرعة عند شروق الشمس، يتدربان معًا عبر الفصول حتى يصبحا شريكين في سباقات الأبطال.
 
-<a href="https://x.com/heyfatema/status/2057401743114383831"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="من مهر إلى بطل: مقطع دعائي لتدريب الخيول" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/665da84f45e8-cover.webp" alt="من مهر إلى بطل: مقطع دعائي لتدريب الخيول" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/665da84f45e8.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=112552441759208"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -810,9 +810,9 @@
 
 **الوصف:** إعلان سينمائي داكن وفاخر مدته 15 ثانية لعطر NOIR ATLAS للرجال، featuring a black glass bottle with gold details, swirling smoke, slow motion reveals, and moody nighttime city lights.
 
-<a href="https://x.com/maarcoofdezz/status/2057371189207584943"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS: إعلان عطر فاخر" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1dd876bc6770-cover.webp" alt="NOIR ATLAS: إعلان عطر فاخر" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1dd876bc6770.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=32815542200176"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -828,9 +828,9 @@
 
 **الوصف:** موظفة استقبال في مكتب التوظيف ترتدي قناعًا عتيقًا تسير نحو بوابة الخروج، تضغط بقناعها على القارئ النحاسي، ثم تمر عبر الأبواب الخشبية إلى غروب المساء.
 
-<a href="https://x.com/Toshi_nyaruo_AI/status/2057371056063553628"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="مكتب التوظيف: موظفة أنمي مقنعة" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/f1d87e5b1060-cover.webp" alt="مكتب التوظيف: موظفة أنمي مقنعة" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/f1d87e5b1060.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=265912135127136"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -913,9 +913,9 @@ Miori تمر بين أقسام البوابة
 
 **الوصف:** تنتهي قراءة الشعر عندما يتصافح قارئ يرتدي قميصًا أسود ومشارك يرتدي هوديي أحمر، يتم التقاطها بشكل درامي من خلال قطع سريعة متكررة وزوايا كاميرا ديناميكية بما في ذلك مشاهد مناظر طبيعية بزاوية عالية.
 
-<a href="https://x.com/koheii/status/2057366338075779578"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="قراءة شعر: مصافحة الختام" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/6b1a96d0a8e6-cover.webp" alt="قراءة شعر: مصافحة الختام" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/6b1a96d0a8e6.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=117761943578854"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -931,9 +931,9 @@ Miori تمر بين أقسام البوابة
 
 **الوصف:** تلتقط زاوية رؤية المصباح اليدوي فرس نهر ضخم يندفع نحو قارب صغير في الليل، مع صرخات، أضواء ساقطة، فوضى شعاع دوار، وانقطاع مفاجئ ينتهي برذاذ ثقيل.
 
-<a href="https://x.com/rahulnanda86/status/2057209986548421005"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="هجوم فرس النهر: فوضى القارب من زاوية رؤية المصباح اليدوي" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/57222ca01b8c-cover.webp" alt="هجوم فرس النهر: فوضى القارب من زاوية رؤية المصباح اليدوي" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/57222ca01b8c.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=95804289194892"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -1038,9 +1038,9 @@ Miori تمر بين أقسام البوابة
 
 **الوصف:** درايف، مصاص دماء ذو شعر أبيض وعيون حمراء متوهجة، يندفع من الظلال ليضرب مجرمًا ضد الجدار بينما يركل آخر إلى الخرسانة في فنون قتالية عنيفة في مسافات قريبة.
 
-<a href="https://x.com/Cortex__Visual/status/2057169968660103528"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="مصاص الدماء درايف: قتال الاندفاع من الظل" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/cf9612e598f2-cover.webp" alt="مصاص الدماء درايف: قتال الاندفاع من الظل" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/cf9612e598f2.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=228243469080818"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -1056,9 +1056,9 @@ Miori تمر بين أقسام البوابة
 
 **الوصف:** عميل سري متورم يقاتل عبر ممر فندق فاخر مضاء بأضواء نيون في تنسيق رشيق لحركات القتال بالأسلحة، محطماً الجدران الزجاجية ومتبادلاً الطلقات عن قرب قبل أن يقف بمفرده وسط الحطام المحترق.
 
-<a href="https://x.com/CharaspowerAI/status/2057106600817557875"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="عميل سري: قتال بالأسلحة في فندق فاخر" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/75d543f2cc4b-cover.webp" alt="عميل سري: قتال بالأسلحة في فندق فاخر" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/75d543f2cc4b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129558828469323"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -1077,9 +1077,9 @@ Miori تمر بين أقسام البوابة
 
 **الوصف:** تبدأ بطلة مدفوعة بالانتقام رحلتها عبر النار والظلام لصيد عشيرة موغوي المخيفة التي ذبحت عائلتها، مواجهة المحاربين القاتلين وخوفها الخاص.
 
-<a href="https://x.com/Elevatestudio3/status/2057090370803273904"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="عشيرة موغوي: عرض انتقام البطل" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/02223aa2b8a7-cover.webp" alt="عشيرة موغوي: عرض انتقام البطل" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/02223aa2b8a7.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=2346035886247"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -1095,9 +1095,9 @@ Miori تمر بين أقسام البوابة
 
 **الوصف:** مباراة كرة سلة عالية الطاقة بين فريق Dogs وCats، حيث يتلقى البطل تمريرة، ويتجاوز المدافعين من خلال لقطات ديناميكية متعددة الزوايا، وينهيها بدنك قوي.
 
-<a href="https://x.com/ai_animer/status/2057089104521924777"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="دنك ساحق: Dogs ضد Cats في كرة السلة" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/772857f9a93e-cover.webp" alt="دنك ساحق: Dogs ضد Cats في كرة السلة" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/772857f9a93e.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=131015158376766"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -1113,9 +1113,9 @@ Miori تمر بين أقسام البوابة
 
 **الوصف:** امرأة تحمل سيفًا تقاتل دبًا قطبيًا ضخمًا على جليد متجمد، ثم يكشف قطع متطابق بسلاسة أنه كان واقعًا افتراضيًا بينما تنزع الجهاز في غرفة معيشتها.
 
-<a href="https://x.com/itsphotogptai/status/2057039315331690930"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="دب قطبي VR: كشف القطع المتطابق" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/758e195d461f-cover.webp" alt="دب قطبي VR: كشف القطع المتطابق" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/758e195d461f.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=129253171349023"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -1139,9 +1139,9 @@ Miori تمر بين أقسام البوابة
 
 **الوصف:** امرأة ذات شعر بني في فستان مزهر يتدفق تستمتع بعلبة Summer Club Pogmosa المبردة عبر مشاهد شاطئية استوائية، من فتحها إلى نخب غروب الشمس في الساعة الذهبية.
 
-<a href="https://x.com/aaliya_va/status/2057012397710213407"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="إعلان شاطئ صيفي لعلبة Summer Club Pogmosa" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/86efc72ec141-cover.webp" alt="إعلان شاطئ صيفي لعلبة Summer Club Pogmosa" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/86efc72ec141.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=148364397035841"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
@@ -1196,9 +1196,9 @@ Miori تمر بين أقسام البوابة
 
 **الوصف:** مقاتل بشري يقاتل روبوت ذكاء اصطناعي إنساني قوي داخل منشأة عالية التقنية، يتبادلون لكمات موجات الصدمة، وتأثيرات معدنية متلألئة، وحركات نهائية ببطء بأسلوب خيال علمي ضخم.
 
-<a href="https://x.com/Itswsm105f/status/2056967677994795446"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="البشر ضد روبوت الذكاء الاصطناعي: معركة خيال علمي" width="640" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/image/awesome/1184c145832b-cover.webp" alt="البشر ضد روبوت الذكاء الاصطناعي: معركة خيال علمي" width="640" /></a>
 
-<a href="https://supabase.cuty.ai/storage/v1/object/public/pub-resource/video/awesome/1184c145832b.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
+<a href="https://www.cuty.ai/prompts/seedance-2?id=19261875913515"><img src="https://img.shields.io/badge/%E2%96%B6%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-FF0000?style=for-the-badge&logoColor=white" alt="مشاهدة الفيديو" /></a>
 
 **المطالبة:**
 
